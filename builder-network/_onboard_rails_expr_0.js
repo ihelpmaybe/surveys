@@ -1,0 +1,1 @@
+(() => { window.__onboardRailsSrc = ''; return {ok:true}; })()

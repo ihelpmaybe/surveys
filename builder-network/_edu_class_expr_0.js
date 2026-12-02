@@ -1,0 +1,1 @@
+(() => { window.__eduClassSrc = ''; return {ok:true}; })()

@@ -1,0 +1,52 @@
+{
+  "joinKey": "bob@example.com",
+  "forms": [
+    {
+      "formId": "1X32Cjy3PJ21anEbl7LDl8OnTfwh5F8PxuVnPoW_Klug",
+      "id": "content_media",
+      "short": "Content",
+      "submittedAt": "2026-11-26 13:00:00",
+      "answers": {
+        "Email": "bob@example.com",
+        "X / Twitter": "@bobfilms",
+        "ONE explainer that still does not exist": "How eHEX \u2192 pHEX bridge actually fails in practice",
+        "Last content you actually finished and learned from \u2014 topic + where": "Finished RH stake math on YT",
+        "Last content you skipped or rage-quit \u2014 what + why": "Rage-quit generic DeFi 101 \u2014 too shallow",
+        "Would you prepay / join a waitlist for that explainer?": "Yes \u2014 waitlist",
+        "email": "bob@example.com",
+        "x": "@bobfilms"
+      }
+    }
+  ],
+  "newsletter": null,
+  "source": "csv-drop",
+  "pulledAt": "2026-11-26T22:56:36Z",
+  "score": {
+    "tier": "strong",
+    "tier_note": "Eligible + proof / prepay / revealed preference boost",
+    "action": "film",
+    "desk_lane": "film",
+    "tag": "film_slate",
+    "strength": "ONE explainer + revealed/waitlist",
+    "signal": "If you could get ONE thing explained clearly this month, what is it?: @bobfilms",
+    "joinKey": "bob@example.com",
+    "newsletter": false,
+    "intro_ready": null,
+    "education_hat": null,
+    "flags": {
+      "reachable": true,
+      "channels": [
+        "email",
+        "x"
+      ],
+      "has_demand": true,
+      "has_supply": true,
+      "has_availability": true,
+      "has_boost": true,
+      "has_demote": true,
+      "form_slug": "content_media"
+    },
+    "intro_eligible": false
+  },
+  "scrubbedAt": "2026-11-26T22:56:36Z"
+}

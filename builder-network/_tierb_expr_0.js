@@ -1,0 +1,1 @@
+(() => { window.__tierbSrc = ''; return {ok:true}; })()

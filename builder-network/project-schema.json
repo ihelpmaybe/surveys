@@ -1,0 +1,25 @@
+{
+  "id": "builder-network-project",
+  "title": "Project entity",
+  "description": "First-class project record — not buried inside a person profile. Local schema stub for later product/intake.",
+  "fields": [
+    { "id": "project_id", "type": "id", "note": "Stable UUID" },
+    { "id": "name", "type": "short", "tags": ["node"] },
+    { "id": "purpose", "type": "long", "help": "Problem + who for", "tags": ["node", "demand"] },
+    { "id": "stage", "type": "enum", "values": ["idea", "prototype", "private_beta", "live", "paused", "abandoned"], "tags": ["heartbeat"] },
+    { "id": "team", "type": "list", "help": "People ids + roles", "tags": ["edge"] },
+    { "id": "resources_have", "type": "long", "tags": ["node"] },
+    { "id": "resources_missing", "type": "long", "tags": ["demand", "edge"] },
+    { "id": "target_customers", "type": "long", "tags": ["demand"] },
+    { "id": "bottlenecks", "type": "long", "tags": ["demand", "heartbeat"] },
+    { "id": "commercial_objectives", "type": "long", "tags": ["intent", "commitment"] },
+    { "id": "next_milestones", "type": "long", "tags": ["heartbeat", "intent"] },
+    { "id": "help_wanted", "type": "long", "tags": ["demand", "edge"] },
+    { "id": "visibility", "type": "enum", "values": ["private", "matchmakers_only", "directory"], "tags": ["permission"] },
+    { "id": "created_at", "type": "timestamp" },
+    { "id": "updated_at", "type": "timestamp" },
+    { "id": "last_confirmed_at", "type": "timestamp" },
+    { "id": "status_active", "type": "boolean" },
+    { "id": "outcomes", "type": "list", "help": "Linked outcome records", "tags": ["outcome"] }
+  ]
+}

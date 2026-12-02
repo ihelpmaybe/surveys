@@ -1,0 +1,125 @@
+{
+  "id": "builder-network-project-intake",
+  "title": "Project entity — grind",
+  "version": "project-v1",
+  "description": "First-class project record. Not buried inside a person profile.\n\nLink yourself with the same alias/email as your baseline. Bounce is fine — operators grind.\n\nDrop the downloaded JSON into inbox/incoming when done.",
+  "sections": [
+    {
+      "id": "project",
+      "title": "0 · Project",
+      "help": "One project per submit. Add another run for another project.",
+      "optional": true,
+      "items": [
+        {
+          "id": "owner_alias",
+          "type": "short",
+          "title": "Your alias or email (same as baseline)",
+          "help": "Links this project to your person node.",
+          "required": false,
+          "tags": ["permission", "edge"]
+        },
+        {
+          "id": "name",
+          "type": "short",
+          "title": "Project name",
+          "required": false,
+          "tags": ["node"]
+        },
+        {
+          "id": "purpose",
+          "type": "long",
+          "title": "Purpose — problem + who it’s for",
+          "required": false,
+          "tags": ["node", "demand"]
+        },
+        {
+          "id": "stage",
+          "type": "mc",
+          "title": "Stage",
+          "choices": ["idea", "prototype", "private_beta", "live", "paused", "abandoned"],
+          "required": false,
+          "tags": ["heartbeat"]
+        },
+        {
+          "id": "team",
+          "type": "long",
+          "title": "Team — people + roles (even if just you)",
+          "required": false,
+          "tags": ["edge"]
+        },
+        {
+          "id": "resources_have",
+          "type": "long",
+          "title": "Resources you already have",
+          "required": false,
+          "tags": ["node"]
+        },
+        {
+          "id": "resources_missing",
+          "type": "long",
+          "title": "Resources missing",
+          "required": false,
+          "tags": ["demand", "edge"]
+        },
+        {
+          "id": "target_customers",
+          "type": "long",
+          "title": "Target customers / users",
+          "required": false,
+          "tags": ["demand"]
+        },
+        {
+          "id": "bottlenecks",
+          "type": "long",
+          "title": "Bottlenecks right now",
+          "required": false,
+          "tags": ["demand", "heartbeat"]
+        },
+        {
+          "id": "commercial_objectives",
+          "type": "long",
+          "title": "Commercial objectives",
+          "required": false,
+          "tags": ["intent", "commitment"]
+        },
+        {
+          "id": "next_milestones",
+          "type": "long",
+          "title": "Next milestones",
+          "required": false,
+          "tags": ["heartbeat", "intent"]
+        },
+        {
+          "id": "help_wanted",
+          "type": "long",
+          "title": "Help wanted — specific asks",
+          "required": false,
+          "tags": ["demand", "edge"]
+        },
+        {
+          "id": "visibility",
+          "type": "mc",
+          "title": "Visibility",
+          "choices": ["private", "matchmakers_only", "directory"],
+          "required": false,
+          "tags": ["permission"]
+        },
+        {
+          "id": "status_active",
+          "type": "mc",
+          "title": "Is this project active?",
+          "choices": ["Yes", "No", "Paused"],
+          "required": false,
+          "tags": ["heartbeat"]
+        },
+        {
+          "id": "outcomes_so_far",
+          "type": "long",
+          "title": "Outcomes so far (users, revenue, intros, lessons)",
+          "required": false,
+          "tags": ["outcome"]
+        }
+      ]
+    }
+  ]
+}

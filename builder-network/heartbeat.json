@@ -1,0 +1,98 @@
+{
+  "id": "pulsechain-builder-heartbeat",
+  "title": "Builder Network — Heartbeat check-in",
+  "version": "heartbeat-v1",
+  "description": "Lightweight recurring update. Keeps the living graph fresh. 2–5 minutes.\n\nGrinders return here when reality changes. Snapshot to graph → drop JSON into inbox/incoming.\n\nIn exchange: anonymized community intelligence and better matches when you opt in.",
+  "sections": [
+    {
+      "id": "pulse",
+      "title": "What’s true right now",
+      "help": "Timestamped when you submit. Old intents expire; skills don’t need re-typing every time.",
+      "optional": true,
+      "items": [
+        {
+          "id": "alias",
+          "type": "short",
+          "title": "Alias or email so we can attach this to your baseline (optional)",
+          "help": "Same as before — or leave blank for anonymous heartbeat.",
+          "required": false,
+          "tags": ["permission", "node"]
+        },
+        {
+          "id": "working_on",
+          "type": "long",
+          "title": "What are you currently working on?",
+          "required": false,
+          "tags": ["heartbeat"]
+        },
+        {
+          "id": "what_changed",
+          "type": "long",
+          "title": "What has changed since your last update?",
+          "required": false,
+          "tags": ["heartbeat"]
+        },
+        {
+          "id": "need_now",
+          "type": "long",
+          "title": "What do you need right now?",
+          "required": false,
+          "tags": ["demand", "heartbeat"]
+        },
+        {
+          "id": "looking_for_now",
+          "type": "long",
+          "title": "What are you looking for right now?",
+          "required": false,
+          "tags": ["intent", "edge"]
+        },
+        {
+          "id": "discovered",
+          "type": "long",
+          "title": "What have you discovered?",
+          "required": false,
+          "tags": ["context", "heartbeat"]
+        },
+        {
+          "id": "want_to_see",
+          "type": "long",
+          "title": "What would you like to see happen?",
+          "required": false,
+          "tags": ["demand", "intent"]
+        },
+        {
+          "id": "availability_now",
+          "type": "mc",
+          "title": "Availability this month",
+          "required": false,
+          "choices": [
+            "None",
+            "A few hours total",
+            "A few hours per week",
+            "5–10 hrs/week",
+            "10+ hrs/week",
+            "Full-time for the right thing",
+            "Depends"
+          ],
+          "tags": ["commitment", "heartbeat"]
+        },
+        {
+          "id": "still_active_intents",
+          "type": "mc",
+          "title": "Are your previous “looking for / project” intents still active?",
+          "required": false,
+          "choices": ["Yes — still active", "Some changed — see notes above", "No — clear old intents", "No prior baseline"],
+          "tags": ["intent", "heartbeat"]
+        },
+        {
+          "id": "ok_contact",
+          "type": "mc",
+          "title": "Contact permission for this update",
+          "required": false,
+          "choices": ["Same as before", "Yes — you may contact me about matches", "No contact"],
+          "tags": ["permission"]
+        }
+      ]
+    }
+  ]
+}

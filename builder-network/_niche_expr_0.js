@@ -1,0 +1,1 @@
+(() => { window.__nicheSrc = ''; return {ok:true}; })()

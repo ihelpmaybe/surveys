@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "updated": "2026-11-26",
+  "workbookHint": "One workbook with one tab per form, or one Sheet per form — either OK. Update sheetId/tab after ensureResponseSheets_ runs.",
+  "forms": [
+    {
+      "id": "demand",
+      "short": "Demand",
+      "tier": "A",
+      "formId": "1QJFBT3QVRN3m0XbV_Rm6q-whTtwVuBLaedmUM2bf2nU",
+      "actionDefault": "build",
+      "sheetId": null,
+      "tab": "Demand",
+      "linked": false
+    },
+    {
+      "id": "talent",
+      "short": "Talent",
+      "tier": "A",
+      "formId": "1fEDBunZZokhh8drYY-fHLzgwEO0C5bY0sBBi4GPRbso",
+      "actionDefault": "intro",
+      "sheetId": null,
+      "tab": "Talent",
+      "linked": false
+    },
+    {
+      "id": "unblock",
+      "short": "Unblock",
+      "tier": "A",
+      "formId": "10t9aRJJ60tIQaxmSnUgCysNXbTVRnjet0zfd2dhMl10",
+      "actionDefault": "intro",
+      "sheetId": null,
+      "tab": "Unblock",
+      "linked": false
+    },
+    {
+      "id": "projects",
+      "short": "Projects",
+      "tier": "A",
+      "formId": "1ZSyR-OB5u7UCx-OtbfatcdiFaylxauMTDJRElHHYfww",
+      "actionDefault": "project",
+      "sheetId": null,
+      "tab": "Projects",
+      "linked": false
+    },
+    {
+      "id": "content_media",
+      "short": "Content",
+      "tier": "A",
+      "formId": "1X32Cjy3PJ21anEbl7LDl8OnTfwh5F8PxuVnPoW_Klug",
+      "actionDefault": "film",
+      "sheetId": null,
+      "tab": "Content",
+      "linked": false
+    },
+    {
+      "id": "education",
+      "short": "Education",
+      "tier": "A",
+      "formId": "1LhpADvn419RDq_pjcY4rKCsdaYh83GIkb9lqJXaBcYA",
+      "actionDefault": "class",
+      "sheetId": null,
+      "tab": "Education",
+      "linked": false
+    },
+    {
+      "id": "onboarding_rails",
+      "short": "Onboarding",
+      "tier": "B",
+      "formId": "1m1SmjcF0lK7vKy0sHV4v_P3P79NCclJxR6gOWFhaW00",
+      "actionDefault": "build",
+      "sheetId": null,
+      "tab": "Onboarding",
+      "linked": false
+    },
+    {
+      "id": "safety_scams",
+      "short": "Safety",
+      "tier": "B",
+      "formId": "1nu1-Z5a318lVhYbdfiruHmwOLrtdEn52OFSRvR5j0T8",
+      "actionDefault": "build",
+      "sheetId": null,
+      "tab": "Safety",
+      "linked": false
+    },
+    {
+      "id": "defi_yield",
+      "short": "DeFi",
+      "tier": "B",
+      "formId": "1FVPWbopOLbC-uMwL-VVXUK-pnyHqR5zTHOCYI7CkzTE",
+      "actionDefault": "build",
+      "sheetId": null,
+      "tab": "DeFi",
+      "linked": false
+    },
+    {
+      "id": "pump_tires",
+      "short": "Pump",
+      "tier": "B",
+      "formId": "1XnRkUk9fbRJ81FqVkXKnYIHYTmr7a2eSzOrDEVROsMQ",
+      "actionDefault": "build",
+      "sheetId": null,
+      "tab": "Pump",
+      "linked": false
+    },
+    {
+      "id": "nfts_art",
+      "short": "NFTs",
+      "tier": "B",
+      "formId": "1iEEstloaEE_C4bP_CfNL6nbRPPcEfTuuKbL3haWqSUQ",
+      "actionDefault": "build",
+      "sheetId": null,
+      "tab": "NFTs",
+      "linked": false
+    },
+    {
+      "id": "pulse_products",
+      "short": "Products",
+      "tier": "B",
+      "formId": "1Kl1uJFcQYQM7go7Tp6RG_W0G8zfEerpYIQp03VlBBtQ",
+      "actionDefault": "build",
+      "sheetId": null,
+      "tab": "Products",
+      "linked": false
+    }
+  ],
+  "notes": [
+    "Paste ensure-response-sheets.gs into Satellites Apps Script project.",
+    "Run ensureResponseSheets_ once (creates destination Sheets if missing).",
+    "Run dumpSheetsRegistry_ and paste Logger output into this file (sheetId/tab/linked).",
+    "Until linked, use inbox/csv-drop/ + pull-sheets.py."
+  ]
+}

@@ -1,0 +1,1 @@
+(() => { window.__catalogSrc = ''; return {ok:true}; })()

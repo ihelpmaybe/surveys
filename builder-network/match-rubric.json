@@ -1,0 +1,510 @@
+{
+  "id": "builder-network-match-rubric",
+  "version": "v4.1",
+  "title": "Reachable action packet",
+  "description": "Lane-aware score using live Form titles. Reachable = any handle/email. No Lena gate. Park > bad intro.",
+  "reachable": {
+    "any_contact": ["email", "x", "telegram", "discord", "other_contact"],
+    "title_aliases": {
+      "email": ["Email", "Email address", "Your email"],
+      "x": ["X / Twitter", "X / Twitter handle", "X handle", "Twitter", "X (Twitter) handle"],
+      "telegram": ["Telegram", "Telegram handle", "TG"],
+      "discord": ["Discord", "Discord username", "Discord handle"],
+      "other_contact": ["Other contact", "Other way to reach you", "Other contact (website, Signal, LinkedIn…)"]
+    }
+  },
+  "newsletter": {
+    "title_aliases": [
+      "Would you like to join the newsletter?",
+      "Want network news / builder updates by email?",
+      "Newsletter",
+      "Email updates"
+    ],
+    "yes_values": ["Yes", "Yes — email me updates", "Yes please", "Maybe later"]
+  },
+  "micro_asks": {
+    "join_confirm": [
+      "Filled another Network form before? Use the same Email or X so we can join your answers."
+    ],
+    "intro_ready": [
+      "Ready for intros this week?"
+    ],
+    "education_hat": [
+      "I'm mainly here to…"
+    ],
+    "intro_ready_yes": ["Yes", "Yes — intro me"],
+    "intro_ready_soft": ["Soft", "Soft — maybe", "Maybe"],
+    "intro_ready_no": ["Not now", "No"]
+  },
+  "title_maps": {
+    "demand": [
+      "What do you wish someone would build?",
+      "What kind of tools do you want on Pulse?",
+      "What would you pay for if it existed?",
+      "What's missing from PulseChain?",
+      "What do you already pay for regularly in crypto / Pulse / tools / education / community?",
+      "If you could only get ONE tool built this year for Pulse, what is it?",
+      "Would you prepay, waitlist, or only buy after others use it first?",
+      "Looking for (structured)",
+      "What kind of help or connection are you looking for?",
+      "Recurring problem you hit that could be a product — what was already tried?",
+      "Data that’s unavailable (or too hard) that you wish existed — pay for a product that filled it?",
+      "Other coins/chains you use when Pulse cannot do the job — and what job that is"
+    ],
+    "supply": [
+      "What are you good at?",
+      "What can you teach?",
+      "What have you built — anything worth sharing?",
+      "Most impressive thing you've built or accomplished",
+      "What can you offer others in this network right now?",
+      "What can you offer in the next 30 days?",
+      "Portfolio / GitHub / site / public proof links",
+      "Portfolio / proof link",
+      "Proof / portfolio link",
+      "Roles that describe you",
+      "What do people typically come to you for help with?",
+      "Stack you ship with fastest (languages, frameworks, chains, tools)",
+      "Shipped anything that made money (or saved money) for someone else? What?",
+      "Deal shapes you will take (cash · equity · rev share · tokens · volunteer · intro-only)",
+      "Preferred deal shapes",
+      "Capable of teaching something to this community?",
+      "If you can teach: topic + format you’d actually run",
+      "Who or what kind of person could unblock this?"
+    ],
+    "availability": [
+      "Able AND willing to deploy your strongest skill soon?",
+      "Hours/week for paid or equity collab in next 30 days",
+      "Hours/week you can actually show up",
+      "Urgency — Today / ASAP · This week · This month · No rush",
+      "Urgency",
+      "Time you’ll give: one evening · weekend · multi-week · async only",
+      "Time you’ll give"
+    ],
+    "demote": [
+      "What's already good enough on Pulse — leave it alone?",
+      "What do you already get free / DIY that you’d refuse to pay for?",
+      "What do you explicitly NOT want?",
+      "What do you already understand well enough — don’t make more of this",
+      "What can you already do well enough — don’t run a class on this",
+      "Topics you’re tired of (dead horses)",
+      "Onboarding advice / checklists you’re sick of — stop making this",
+      "Safety advice / “don’t get scammed” content you’re sick of — stop making this",
+      "Yield / APY advice you’re sick of — stop making this",
+      "Product categories / rating asks you’re sick of — stop making this"
+    ],
+    "boosts": [
+      "Portfolio / GitHub / site / public proof links",
+      "Portfolio / proof link",
+      "Proof / portfolio link",
+      "Most impressive thing you've built or accomplished",
+      "Shipped anything that made money (or saved money) for someone else? What?",
+      "If you could only get ONE tool built this year for Pulse, what is it?",
+      "Would you prepay, waitlist, or only buy after others use it first?",
+      "Would you join a waitlist / reminder for that ONE explainer?",
+      "For that ONE class: prepay, waitlist, or only after reviews?",
+      "Live link / demo / repo",
+      "Project name / working title",
+      "Project name",
+      "ONE step on that path that still breaks you (or would break a normal)",
+      "For that ONE broken step: pay guided fix, waitlist, or free docs only?"
+    ],
+    "talent_offer": [
+      "What can you offer others in this network right now?",
+      "What can you offer in the next 30 days?",
+      "Most impressive thing you've built or accomplished",
+      "What do people typically come to you for help with?"
+    ],
+    "talent_proof": [
+      "Portfolio / GitHub / site / public proof links",
+      "Portfolio / proof link",
+      "Proof / portfolio link",
+      "Shipped anything that made money (or saved money) for someone else? What?"
+    ],
+    "talent_hours": [
+      "Hours/week for paid or equity collab in next 30 days",
+      "Hours/week you could put on a paid or equity collab in the next 30 days",
+      "Hours/week you can actually show up",
+      "Able AND willing to deploy your strongest skill soon?",
+      "For your strongest skill: are you able AND willing to deploy it in a collaboration soon?"
+    ],
+    "talent_deals": [
+      "Deal shapes you will take (cash · equity · rev share · tokens · volunteer · intro-only)",
+      "Deal shapes you will take",
+      "Preferred deal shapes",
+      "Preferred deal structures"
+    ],
+    "talent_not_intro": [
+      "Who should we *not* intro you to right now? (role / situation — not a name)"
+    ],
+    "talent_inverse": [
+      "Intros that waste your time — stop offering these"
+    ],
+    "talent_bandwidth": [
+      "Bandwidth for new collabs this month?"
+    ],
+    "demand_one_tool": [
+      "If you could only get ONE tool built this year for Pulse, what is it?"
+    ],
+    "demand_prepay": [
+      "Would you prepay, waitlist, or only buy after others use it first?"
+    ],
+    "demand_paid": [
+      "What do you already pay for regularly in crypto / Pulse / tools / education / community?",
+      "Last paid thing that disappointed you — what + why?"
+    ],
+    "unblock_stuck": [
+      "What are you blocked on? (one concrete stuck point)",
+      "What are you blocked on?",
+      "What does “unblocked” look like? (verifiable outcome)",
+      "What does “unblocked” look like?"
+    ],
+    "unblock_paid": [
+      "Have you paid (or tried to pay) anyone to solve this already? What happened?"
+    ],
+    "unblock_peers": [
+      "How many peers share this same block? (0 / a few / many / whole community)",
+      "How many peers share this same block?"
+    ],
+    "unblock_person": [
+      "Who or what kind of person could unblock this?"
+    ],
+    "project_last_use": [
+      "Last time a real user used this (this week · this month · >90 days · never)",
+      "Last time a real user used this"
+    ],
+    "project_pay": [
+      "Last time someone paid or firmly committed (never · tip · paid · prefer not)",
+      "Last time someone paid or firmly committed",
+      "Paying users, waitlist, or neither?"
+    ],
+    "project_bus": [
+      "If you vanished 90 days — does it keep moving? Who runs it?"
+    ],
+    "project_kill": [
+      "Kill criteria — when do you shut this down?",
+      "What almost killed this project in the last 90 days?"
+    ],
+    "project_unblock": [
+      "ONE unblock for the next 30 days",
+      "ONE unblock for the next 30 days (hire / capability / decision)"
+    ],
+    "project_want": [
+      "What you want from this form: intros · users · capital intros · feedback only · listing only",
+      "What you want from this form"
+    ],
+    "project_stage": [
+      "Stage (Idea · Prototype · Private beta · Live · Paused · Abandoned)",
+      "Stage",
+      "Active or planned project to list?"
+    ],
+    "project_name": [
+      "Project name / working title",
+      "Project name"
+    ],
+    "project_intro_role": [
+      "If we intro ONE person, what role? (not a name)"
+    ],
+    "film_one": [
+      "If you could get ONE thing explained clearly this month, what is it?",
+      "ONE explainer that still does not exist"
+    ],
+    "film_gaps": [
+      "What questions about Pulse / HEX / crypto do you still not have a clear answer to?",
+      "Knowledge gaps right now (check all + other)",
+      "Knowledge gaps right now"
+    ],
+    "film_finished": [
+      "Last content you actually finished and learned from — topic + where"
+    ],
+    "film_rage": [
+      "Last content you skipped or rage-quit — what + why"
+    ],
+    "film_waitlist": [
+      "Would you join a waitlist / reminder for that ONE explainer?",
+      "Would you prepay / join a waitlist for that explainer?"
+    ],
+    "film_pay": [
+      "Would you pay for a clear answer to your top question? (only free · tip · course-ish band · never)",
+      "Would you pay for a clear answer to your top question?"
+    ],
+    "class_one": [
+      "If you could take ONE class this month that changes how you use Pulse/HEX, what is it?"
+    ],
+    "class_outcome": [
+      "After that class, what should you be able to do that you can’t do now?",
+      "After that class, what should you be able to **do** that you can’t do now?"
+    ],
+    "class_finished": [
+      "Last class/cohort you finished — what made you stay?"
+    ],
+    "class_ghosted": [
+      "Last class you ghosted or refunded — why?"
+    ],
+    "class_show_up": [
+      "Free Discord “class” vs paid cohort — which do you actually show up for?"
+    ],
+    "class_prepay": [
+      "For that ONE class: prepay, waitlist, or only after reviews?",
+      "For that ONE class: prepay · waitlist · only after reviews"
+    ],
+    "class_teach": [
+      "Capable of teaching something to this community?",
+      "If you can teach: topic + format you’d actually run",
+      "Co-teach / TA if we filled the room?",
+      "I'm mainly here to…"
+    ],
+    "class_cohort": [
+      "Cohort size you’ll tolerate: 1:1 · <10 · 10–30 · big webinar",
+      "Cohort size you’ll tolerate"
+    ],
+    "onboard_last_move": [
+      "Last time you successfully moved value on or off Pulse — roughly when?"
+    ],
+    "onboard_one_step": [
+      "ONE step on that path that still breaks you (or would break a normal)"
+    ],
+    "onboard_got_you": [
+      "Who or what actually got you onto Pulse the first time?"
+    ],
+    "onboard_buddy_fail": [
+      "Last time you tried to onboard someone else — what broke? (or never tried)"
+    ],
+    "onboard_first_24h": [
+      "First 24 hours after arriving: what did you need that wasn’t there?"
+    ],
+    "onboard_handholding": [
+      "Handholding that would actually work for you"
+    ],
+    "onboard_pay_step": [
+      "For that ONE broken step: pay guided fix, waitlist, or free docs only?"
+    ],
+    "onboard_inverse": [
+      "Onboarding advice / checklists you’re sick of — stop making this"
+    ],
+    "onboard_worst": [
+      "What’s the worst part of that path?"
+    ],
+    "onboard_path": [
+      "How do you generally get in and out of PulseChain?"
+    ],
+    "safety_near": [
+      "Last near-miss or scam touch (you or someone close) — roughly when?"
+    ],
+    "safety_one_tool": [
+      "ONE safety tool you’d actually open before clicking / approving",
+      "What single warning or tool would have stopped it (or would stop the next one)?"
+    ],
+    "safety_pay": [
+      "For that ONE tool: free only, tip, small monthly, or never pay?"
+    ],
+    "safety_inverse": [
+      "Safety advice / “don’t get scammed” content you’re sick of — stop making this"
+    ],
+    "defi_last_action": [
+      "Last time you actually put capital into a Pulse yield / LP / borrow action?"
+    ],
+    "defi_one_pain": [
+      "ONE yield pain that would make you switch products tomorrow",
+      "What would a “good” Pulse yield product do that nothing does well today? (one clear sentence)"
+    ],
+    "defi_pay": [
+      "For that ONE fix: prepay, waitlist, or free only?"
+    ],
+    "defi_inverse": [
+      "Yield / APY advice you’re sick of — stop making this"
+    ],
+    "products_weekly": [
+      "ONE Pulse product you actually opened in the last 7 days (name it)"
+    ],
+    "products_abandon": [
+      "ONE product you tried and abandoned — what broke trust or UX?",
+      "Ever stopped using a Pulse product after liking it — what broke trust or UX?"
+    ],
+    "products_pay": [
+      "For the #1 gap on a product you still use: pay, waitlist, or free only?"
+    ],
+    "products_promote": [
+      "Which ONE existing product should the network promote hardest right now? Why?",
+      "Which **one** existing product should the network promote hardest right now? Why?",
+      "Which one existing product should the network promote hardest right now? Why?"
+    ],
+    "products_inverse": [
+      "Product categories / rating asks you’re sick of — stop making this"
+    ],
+    "nfts_last_pulse": [
+      "Last time you bought / minted / traded an NFT on Pulse?"
+    ],
+    "nfts_one_open": [
+      "ONE Pulse NFT / art drop or tool you’d actually open this month (name it)",
+      "Last NFT you bought or minted (any chain) — what made it worth it? (or: never, because…)"
+    ],
+    "nfts_pay": [
+      "For that ONE: pay mint/tip, waitlist, or free only?"
+    ],
+    "nfts_inverse": [
+      "NFT / “art on Pulse” pitches you’re sick of — stop making this"
+    ],
+    "nfts_intro_ready": [
+      "Ready for artist / hirer intros this week?"
+    ],
+    "pump_last_open": [
+      "Last time you actually opened pump.tires?"
+    ],
+    "pump_one_pain": [
+      "ONE pain that would make you quit (or never start) Pump.tires",
+      "Worst moment using it (one line)"
+    ],
+    "pump_pay": [
+      "For that ONE fix: prepay tools, waitlist, or free only?",
+      "Would you pay for"
+    ],
+    "pump_inverse": [
+      "Launchpad / pump.fun advice you’re sick of — stop making this"
+    ],
+    "hw_last_buy": [
+      "Last time you bought a device specifically for crypto / Pulse use?"
+    ],
+    "hw_one_use": [
+      "ONE real use that would make you take units this quarter (not pallet fantasy)"
+    ],
+    "hw_pay": [
+      "For that buy: deposit now, waitlist when priced, or only free/subsidized?",
+      "Budget band per unit (or only free/subsidized)"
+    ],
+    "hw_inverse": [
+      "Tablet / hardware-drop pitches you’re sick of — stop making this"
+    ],
+    "data_last_open": [
+      "Last time you actually opened a Pulse / HEX data tool?"
+    ],
+    "data_one_gap": [
+      "ONE data gap that would change a decision this month",
+      "What data is unavailable (or too hard to get) that you wish existed on Pulse?"
+    ],
+    "data_pay": [
+      "For that ONE view: prepay, waitlist, or free only?",
+      "Would you pay for a Pulse data product that filled your unavailable-data gap?"
+    ],
+    "data_inverse": [
+      "Dashboards / “alpha screens” you’re sick of — stop making this"
+    ],
+    "referral_last_share": [
+      "Last time you actually shared a referral / affiliate link (any product)?"
+    ],
+    "referral_one_offer": [
+      "ONE offer you’d refer people into this month if tracking + payout were fair"
+    ],
+    "referral_pay": [
+      "For that rail: pay for analytics, waitlist, or free links only?",
+      "Would you pay for premium referral analytics?"
+    ],
+    "referral_inverse": [
+      "Referral / “earn by sharing” pitches you’re sick of — stop making this"
+    ],
+    "referral_ready": [
+      "Ready to push referral links this week?"
+    ],
+    "creators_last_tip": [
+      "Last time you tipped or got tipped on-chain (any chain)?"
+    ],
+    "creators_one_rail": [
+      "ONE rail change that would move tips onto Pulse this month",
+      "What would make you move tip volume onto PulseChain?"
+    ],
+    "creators_pay": [
+      "For that ONE setup: pay for help, waitlist, or free docs only?"
+    ],
+    "creators_inverse": [
+      "Cam / crypto-tip pitches you’re sick of — stop making this"
+    ],
+    "creators_intro_ready": [
+      "Ready for Pulse cam / tip pioneer intros this week?",
+      "Want intros to Pulse cam / tip pioneers, or DIY docs only?"
+    ]
+  },
+  "any_demand": [
+    "whats_up",
+    "wish_someone_built",
+    "tools_wanted",
+    "would_pay_for",
+    "already_pay_for",
+    "one_tool_this_year",
+    "prepay_waitlist",
+    "missing_from_pulse",
+    "looking_for_structured",
+    "need",
+    "help_wanted",
+    "need_now",
+    "one_unblock",
+    "stuck_on"
+  ],
+  "any_supply": [
+    "roles",
+    "impressive",
+    "shipped_for_money",
+    "go_to_for",
+    "offer",
+    "portfolio",
+    "deal_shapes",
+    "hours_week",
+    "can_offer",
+    "good_at",
+    "proof_link"
+  ],
+  "any_availability": [
+    "availability_now",
+    "start_timing",
+    "hours_week"
+  ],
+  "boosts": [
+    "portfolio",
+    "project_name",
+    "impressive",
+    "shipped_for_money",
+    "one_tool_this_year",
+    "proof_link",
+    "prepay_waitlist"
+  ],
+  "form_actions": {
+    "demand": "build",
+    "talent": "intro",
+    "unblock": "intro",
+    "projects": "project",
+    "content_media": "film",
+    "content": "film",
+    "education": "class",
+    "onboarding_rails": "build",
+    "safety_scams": "build",
+    "defi_yield": "build",
+    "pump_tires": "build",
+    "nfts_art": "build",
+    "pulse_products": "build",
+    "hardware": "park",
+    "data": "build",
+    "referral": "build",
+    "creators_cam": "intro"
+  },
+  "desk_lanes": ["intro", "film", "class", "project", "park"],
+  "lane_map": {
+    "intro": "intro",
+    "film": "film",
+    "class": "class",
+    "project": "project",
+    "build": "project",
+    "park": "park"
+  },
+  "tiers": {
+    "park": "No reachable channel for an act that needs contact, or explicit park / not-now",
+    "thin": "Lane signal weak (wishlist-only, no proof, or missing readiness)",
+    "intro_eligible": "Ready for the lane act (intro / slate / triage)",
+    "strong": "Eligible + proof / prepay / revealed preference boost"
+  },
+  "ingest": {
+    "drop_dir": "inbox/incoming",
+    "scrubbed_dir": "inbox/scrubbed",
+    "matched_dir": "inbox/matched",
+    "parked_dir": "inbox/parked",
+    "csv_drop_dir": "inbox/csv-drop"
+  },
+  "notes": "v4.1: title_maps for live Forms; lane-aware scoring; newsletter exact title; micro_asks keys for upgrade-harvest-microasks.gs."
+}

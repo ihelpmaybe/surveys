@@ -1,0 +1,49 @@
+{
+  "sections": 12,
+  "questions": 136,
+  "section_order": [
+    "permission",
+    "demand",
+    "talent",
+    "heartbeat",
+    "projects",
+    "balance_sheet",
+    "collab",
+    "incentives",
+    "problems",
+    "skills_detail",
+    "pulse_color",
+    "open"
+  ],
+  "tag_counts": {
+    "node": 36,
+    "intent": 36,
+    "demand": 34,
+    "edge": 26,
+    "context": 23,
+    "heartbeat": 17,
+    "permission": 16,
+    "commitment": 13,
+    "proof": 12,
+    "color": 10,
+    "outcome": 4,
+    "distribution": 2,
+    "activation": 2
+  },
+  "killed_vs_prior": [
+    "USD bag sizes / net worth / wallet addresses",
+    "Forced complete profiles / required gates",
+    "Price-multiple grids as core (demoted/removed; short thesis kept as color)",
+    "Treating Pulse lore as primary product"
+  ],
+  "added_for_coordination": [
+    "Heartbeat section (current activity / change)",
+    "Demand + commitment ladder",
+    "Deployable capital \u2260 wealth; audience \u2260 distribution",
+    "Project-as-entity fields",
+    "Conditional intent + incentives",
+    "Problem database seeds",
+    "Negative preferences; outcome follow-up permission",
+    "Participation visibility levels"
+  ]
+}

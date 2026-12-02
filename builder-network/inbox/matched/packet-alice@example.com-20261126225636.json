@@ -1,0 +1,61 @@
+{
+  "joinKey": "alice@example.com",
+  "forms": [
+    {
+      "formId": "1fEDBunZZokhh8drYY-fHLzgwEO0C5bY0sBBi4GPRbso",
+      "id": "talent",
+      "short": "Talent",
+      "submittedAt": "2026-11-26 12:00:00",
+      "answers": {
+        "Email": "alice@example.com",
+        "X / Twitter": "@alicebuilds",
+        "Telegram": "@alice_tg",
+        "What are you good at?": "Solidity + Pulse tooling",
+        "What can you offer in the next 30 days?": "Ship a staking dashboard MVP",
+        "Hours/week you can actually show up": "10",
+        "Preferred deal shapes": "Paid milestone + equity-light",
+        "Proof / portfolio link": "https://github.com/example/alice",
+        "email": "alice@example.com",
+        "x": "@alicebuilds",
+        "telegram": "@alice_tg"
+      }
+    }
+  ],
+  "newsletter": null,
+  "source": "csv-drop",
+  "pulledAt": "2026-11-26T22:56:36Z",
+  "score": {
+    "tier": "strong",
+    "tier_note": "Eligible + proof / prepay / revealed preference boost",
+    "action": "intro",
+    "desk_lane": "intro",
+    "tag": "talent_supply",
+    "strength": "supply+hours+proof",
+    "signal": "What can you offer others in this network right now?: Ship a staking dashboard MVP",
+    "joinKey": "alice@example.com",
+    "newsletter": false,
+    "intro_ready": null,
+    "education_hat": null,
+    "flags": {
+      "reachable": true,
+      "channels": [
+        "email",
+        "x",
+        "telegram"
+      ],
+      "has_demand": true,
+      "has_supply": true,
+      "has_availability": true,
+      "has_boost": true,
+      "has_demote": true,
+      "form_slug": "talent"
+    },
+    "intro_eligible": true
+  },
+  "scrubbedAt": "2026-11-26T22:56:36Z",
+  "outcome": {
+    "act": "match",
+    "note": "smoke matched",
+    "at": "2026-11-26T22:57:24Z"
+  }
+}

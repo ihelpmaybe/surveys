@@ -1,0 +1,63 @@
+/* Plain local draft — editing only. Live face = Google Forms. */
+:root {
+  --bg: #111;
+  --panel: #1a1a1a;
+  --ink: #eee;
+  --muted: #999;
+  --line: #333;
+  --accent: #8af;
+  --ok: #6c6;
+  --danger: #f88;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 15px/1.45 system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 24px 16px 80px; }
+.brand, .hero-art, .theme-switch, .badge, .section-art, #fx-wash, #fx-particles { display: none !important; }
+.nav { font-size: 13px; color: var(--muted); margin: 0 0 16px; }
+.nav a { color: var(--accent); }
+.nav .sep { margin: 0 4px; opacity: 0.5; }
+h1 { font-size: 1.35rem; margin: 0 0 8px; font-weight: 650; }
+.desc { color: var(--muted); white-space: pre-wrap; margin: 0 0 16px; font-size: 13px; }
+.progress { color: var(--muted); font-size: 12px; margin-bottom: 12px; }
+.progress-bar { display: inline-block; width: 120px; height: 3px; background: #333; vertical-align: middle; margin-left: 8px; }
+.progress-bar > i { display: block; height: 100%; width: var(--pct, 0%); background: var(--accent); }
+.tier-chip { margin-left: 8px; font-size: 11px; color: var(--muted); }
+section.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 14px 14px 6px;
+  margin-bottom: 12px;
+}
+section.card h2 { margin: 0 0 8px; font-size: 1.05rem; }
+.sec-help:empty { display: none; }
+.item { margin-bottom: 14px; }
+.item-title { font-weight: 600; margin-bottom: 4px; }
+.item-help { color: var(--muted); font-size: 12px; margin-bottom: 6px; }
+.item-help:empty { display: none; }
+.header-block { border-left: 2px solid var(--accent); padding-left: 10px; margin-bottom: 12px; }
+.choice-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 4px; }
+label.choice { display: flex; gap: 8px; padding: 4px 0; cursor: pointer; }
+input[type="text"], textarea {
+  width: 100%; background: #0c0c0c; border: 1px solid var(--line);
+  color: var(--ink); padding: 8px; font: inherit;
+}
+textarea { min-height: 80px; }
+.actions {
+  display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px;
+  position: sticky; bottom: 0; background: linear-gradient(transparent, var(--bg) 30%);
+  padding: 16px 0 8px;
+}
+button {
+  font: inherit; border: 1px solid var(--line); background: #222; color: var(--ink);
+  padding: 8px 12px; cursor: pointer;
+}
+button.primary { background: var(--accent); border-color: var(--accent); color: #061018; font-weight: 600; }
+button.ghost { background: transparent; }
+.toast { margin-top: 10px; color: var(--ok); font-size: 13px; }
+.err { color: var(--danger); font-size: 13px; margin-top: 8px; }

@@ -1,0 +1,52 @@
+{
+  "joinKey": "anon-projects-1",
+  "forms": [
+    {
+      "formId": "1ZSyR-OB5u7UCx-OtbfatcdiFaylxauMTDJRElHHYfww",
+      "id": "projects",
+      "short": "Projects",
+      "submittedAt": "2026-11-26 14:00:00",
+      "answers": {
+        "Last time someone paid or used this": "GhostDAO",
+        "ONE unblock for the next 30 days": "Never shipped / idea only",
+        "Kill criteria": "Need a designer who ships",
+        "None": [
+          "Kill if no user by Q1"
+        ]
+      }
+    }
+  ],
+  "newsletter": null,
+  "source": "csv-drop",
+  "pulledAt": "2026-11-26T22:56:36Z",
+  "score": {
+    "tier": "thin",
+    "tier_note": "Lane signal weak (wishlist-only, no proof, or missing readiness)",
+    "action": "project",
+    "desk_lane": "project",
+    "tag": "theater",
+    "strength": "idea theater \u2014 park unless proof appears",
+    "signal": "ONE unblock for the next 30 days: Never shipped / idea only",
+    "joinKey": "anon-projects-1",
+    "newsletter": false,
+    "intro_ready": null,
+    "education_hat": null,
+    "flags": {
+      "reachable": false,
+      "channels": [],
+      "has_demand": false,
+      "has_supply": false,
+      "has_availability": false,
+      "has_boost": false,
+      "has_demote": false,
+      "form_slug": "projects"
+    },
+    "intro_eligible": false
+  },
+  "scrubbedAt": "2026-11-26T22:56:36Z",
+  "outcome": {
+    "act": "park",
+    "note": "smoke parked",
+    "at": "2026-11-26T22:57:24Z"
+  }
+}
