@@ -1,15 +1,10 @@
-# Surveys & Slides
+﻿# Surveys
 
 Public face: **https://ihelpmaybe.github.io/surveys/**
 
-One site, two lanes:
+Google Forms hub — start **Demand → Talent**, then ordered / optional lanes. Tip jar on the page (bonded package). Twin list also at `/questionnaires/`.
 
-| Lane | What |
-|---|---|
-| **Surveys** | Google Forms — start **Demand → Talent**, then ordered / optional lanes |
-| **Slides** | Teaching PowerPoints + speech markdown (from the presentations set) |
-
-Tip jar on the page (bonded package). Twin list also at `/questionnaires/`.
+Teaching decks/speeches stay in private `presentations/` (and optionally under local `site/decks` for authoring). They are **not** published on the public surveys hub.
 
 ---
 
@@ -17,7 +12,7 @@ Tip jar on the page (bonded package). Twin list also at `/questionnaires/`.
 
 | Path | Role |
 |------|------|
-| `site/` | Static hub UI + `decks/*.pptx` + `speeches/*.md` (copy into `ihelpmaybe.github.io/surveys/`) |
+| `site/` | Hub source (`index.html`; local decks/speeches optional, not for Pages) |
 | `builder-network/` | Form suite, satellites, Apps Script upgrades |
 | `unblock-request/` | Unblock form |
 | `*.gs` | Standalone Apps Script surveys |
@@ -25,24 +20,7 @@ Tip jar on the page (bonded package). Twin list also at `/questionnaires/`.
 
 ## Ship the face
 
-```bash
-# from vault
-Copy-Item surveys\site\* ihelpmaybe.github.io\surveys\ -Recurse -Force
-# then push ihelpmaybe.github.io
+```powershell
+Copy-Item surveys\site\index.html ihelpmaybe.github.io\surveys\index.html -Force
+# then push ihelpmaybe.github.io — do not copy decks/ or speeches/ to Pages
 ```
-
-Refresh decks from private `presentations/` when talks change:
-
-```bash
-Copy-Item presentations\*.pptx surveys\site\decks\ -Force
-Copy-Item presentations\speeches\*.md surveys\site\speeches\ -Force
-```
-
-## Clone
-
-```bash
-gh repo clone ihelpmaybe/surveys
-```
-
-**License:** MIT (see `LICENSE`).
-
