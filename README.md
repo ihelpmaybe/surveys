@@ -1,23 +1,48 @@
-# Surveys (private)
+# Surveys & Slides
 
-PulseChain / HEX survey + builder-network form suite (Google Apps Script, local HTML, satellite forms).
+Public face: **https://ihelpmaybe.github.io/surveys/**
+
+One site, two lanes:
+
+| Lane | What |
+|---|---|
+| **Surveys** | Google Forms — start **Demand → Talent**, then ordered / optional lanes |
+| **Slides** | Teaching PowerPoints + speech markdown (from the presentations set) |
+
+Tip jar on the page (bonded package). Twin list also at `/questionnaires/`.
+
+---
 
 ## Layout
 
 | Path | Role |
 |------|------|
-| `builder-network/` | Form suite, satellites, upgrade scripts, inbox scrubbers |
+| `site/` | Static hub UI + `decks/*.pptx` + `speeches/*.md` (copy into `ihelpmaybe.github.io/surveys/`) |
+| `builder-network/` | Form suite, satellites, Apps Script upgrades |
 | `unblock-request/` | Unblock form |
 | `*.gs` | Standalone Apps Script surveys |
-| `AGENTS.md` | Rules for coding agents |
-| `BACKLOG.md` | Zoomed-out AI work queue |
+| `AGENTS.md` / `BACKLOG.md` | Agent rules + mint warehouse |
 
-## Live faces
+## Ship the face
 
-Hub form IDs / published URLs live with the ihelpmaybe site — do not invent new public form homes here.
+```bash
+# from vault
+Copy-Item surveys\site\* ihelpmaybe.github.io\surveys\ -Recurse -Force
+# then push ihelpmaybe.github.io
+```
+
+Refresh decks from private `presentations/` when talks change:
+
+```bash
+Copy-Item presentations\*.pptx surveys\site\decks\ -Force
+Copy-Item presentations\speeches\*.md surveys\site\speeches\ -Force
+```
 
 ## Clone
 
 ```bash
 gh repo clone ihelpmaybe/surveys
 ```
+
+**License:** MIT (see `LICENSE`).
+
