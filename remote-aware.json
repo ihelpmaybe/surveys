@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "surveys",
+  "name": "Surveys",
+  "visit_slug": "surveys",
+  "public": true,
+  "repo": "https://github.com/ihelpmaybe/surveys",
+  "faces": [
+    { "role": "hub", "url": "https://ihelpmaybe.github.io/surveys/" }
+  ],
+  "health_url": null,
+  "dependabot": true,
+  "package_dirs": [],
+  "footer": true,
+  "analytics": true,
+  "sealed": false,
+  "notes": "Static Google Forms hub. Tip jar on page; shared footer with donate suppressed (data-ihmb-no-donate). Teaching decks are private — not on Pages."
+}

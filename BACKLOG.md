@@ -1,5 +1,7 @@
 # Surveys — zoomed-out backlog
 
+> **Agents:** pick work from `starters/open/`, not this table. Mint: `powershell -NoProfile -File scripts/mint-starters.ps1`
+
 Format: `- [ ] **P?** · Title — done = …`
 
 ## P0

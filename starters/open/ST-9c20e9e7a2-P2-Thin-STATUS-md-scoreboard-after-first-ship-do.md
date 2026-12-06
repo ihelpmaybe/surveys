@@ -1,0 +1,24 @@
+﻿---
+id: ST-9c20e9e7a2
+sev: P2
+lane: backlog
+hours: 2-8
+source: BACKLOG.md
+---
+
+# JOB
+**P2** · Thin STATUS.md scoreboard after first ship — done = file exists
+
+# DONE WHEN
+- file exists
+- Verifiable in this repo — not an essay-only finish.
+
+# TOUCH
+- Infer from the job line. Prefer existing paths named there.
+
+# BANS
+- No Cursor Origin
+- No secrets / seeds / keys in commits
+- No mainnet try-it nag
+- No inventing a parallel app when a sibling already owns the surface
+- One starter per turn — then move this file to `starters/_done/`

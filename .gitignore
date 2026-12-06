@@ -10,3 +10,14 @@ node_modules/
 site/decks/
 site/speeches/
 
+# Live response drops — fixtures under inbox/*/packet-*-@example.com* may stay tracked
+builder-network/inbox/csv-drop/*.csv
+builder-network/inbox/incoming/*.json
+builder-network/inbox/scrubbed/packet-*.json
+builder-network/inbox/matched/packet-*.json
+builder-network/inbox/parked/packet-*.json
+!builder-network/inbox/scrubbed/packet-*@example.com*.json
+!builder-network/inbox/matched/packet-*@example.com*.json
+!builder-network/inbox/parked/packet-*@example.com*.json
+_live-face-snip.html
+

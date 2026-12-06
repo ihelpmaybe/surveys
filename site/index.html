@@ -5,59 +5,55 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#000000" />
-  <title>Surveys &amp; Slides — PulseChain / HEX | ihelpmaybe</title>
-  <meta name="description" content="Easy PulseChain network surveys (start Demand → Talent) plus teaching slide decks for HEX, Pulse, and ihelpmaybe tools. Tip jar on this page." />
-  <meta name="keywords" content="PulseChain, HEX, surveys, questionnaires, teaching decks, PulseX, ihelpmaybe" />
+  <style>html,body{background:#000;color:#e8e8e8;margin:0}</style>
+  <title>Surveys — PulseChain / HEX | ihelpmaybe</title>
+  <meta name="description" content="Easy PulseChain network surveys (start Demand → Talent). Tip jar on this page. Not financial advice." />
+  <meta name="keywords" content="PulseChain, HEX, surveys, questionnaires, ihelpmaybe" />
+  <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://ihelpmaybe.github.io/surveys/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="ihelpmaybe" />
-  <meta property="og:title" content="Surveys &amp; Slides — PulseChain / HEX" />
-  <meta property="og:description" content="Start with Demand → Talent. Then teaching PowerPoint decks. Tip jar included." />
+  <meta property="og:title" content="Surveys — PulseChain / HEX" />
+  <meta property="og:description" content="Start with Demand → Talent. Tip jar included. Not financial advice." />
   <meta property="og:url" content="https://ihelpmaybe.github.io/surveys/" />
-  <meta property="og:image" content="https://ihelpmaybe.github.io/hub-icons/surveys.svg" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Surveys &amp; Slides — PulseChain / HEX" />
-  <meta name="twitter:description" content="Start with Demand → Talent. Then teaching decks." />
+  <meta property="og:image" content="https://ihelpmaybe.github.io/surveys/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Surveys — PulseChain / HEX" />
+  <meta name="twitter:description" content="Start with Demand → Talent. Not financial advice." />
+  <meta name="twitter:image" content="https://ihelpmaybe.github.io/surveys/og.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "name": "Surveys & Slides",
+    "@type": "WebApplication",
+    "name": "Surveys",
+    "alternateName": "ihelpmaybe Surveys",
     "url": "https://ihelpmaybe.github.io/surveys/",
-    "description": "PulseChain / HEX network surveys and teaching decks.",
-    "isPartOf": { "@type": "WebSite", "name": "ihelpmaybe", "url": "https://ihelpmaybe.github.io/" }
+    "description": "PulseChain / HEX network surveys. Start Demand, then Talent. Not financial advice.",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any",
+    "isPartOf": { "@type": "WebSite", "name": "ihelpmaybe", "url": "https://ihelpmaybe.github.io/" },
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
   }
   </script>
   <style>
     html, body { margin: 0; background: #000; color: #e8e8e8; font-family: "Segoe UI", system-ui, sans-serif; }
     a { color: inherit; }
+    .skip {
+      position: absolute; left: -9999px; top: 0;
+      background: #16122a; color: #e8e8e8; padding: 0.55rem 0.85rem;
+      border: 1px solid #6e5cff; border-radius: 8px; z-index: 20; text-decoration: none;
+    }
+    .skip:focus { left: 0.75rem; top: 0.75rem; }
     .wrap { max-width: 1180px; margin: 0 auto; padding: 1.1rem clamp(1rem, 3vw, 2rem) 3rem; }
     .eyebrow { margin: 0 0 0.35rem; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: #8a8a8a; }
-    .eyebrow a { color: #bdbdbd; text-decoration: none; }
-    .eyebrow a:hover { text-decoration: underline; }
+    .eyebrow a { color: #d0d0d0; text-decoration: underline; text-underline-offset: 2px; }
+    .eyebrow a:hover { color: #e8e8e8; }
     h1 { margin: 0 0 0.35rem; font-size: clamp(1.55rem, 3vw, 2.05rem); letter-spacing: -0.02em; }
     .lede { margin: 0 0 1rem; color: #8a8a8a; line-height: 1.45; max-width: 42rem; }
     .lede strong { color: #e8e8e8; }
-
-    .lanes {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 0.65rem;
-      margin: 0 0 1.1rem;
-    }
-    .lane {
-      display: block; text-decoration: none;
-      border: 1px solid #2a2a2a; border-radius: 12px; background: #0a0a0a;
-      padding: 0.95rem 1rem; cursor: pointer; color: inherit; font: inherit; text-align: left;
-    }
-    .lane:hover, .lane:focus-visible { border-color: #4a4a4a; outline: none; }
-    .lane.active { border-color: #6e5cff; box-shadow: inset 0 0 0 1px #6e5cff55; }
-    .lane .k { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: #9b8cff; margin: 0 0 0.25rem; }
-    .lane .t { font-weight: 700; font-size: 1.05rem; margin: 0 0 0.2rem; }
-    .lane .d { margin: 0; color: #8a8a8a; font-size: 0.84rem; line-height: 1.35; }
-
-    .panel { display: none; }
-    .panel.on { display: block; }
+    .nfa { margin: 0 0 1.15rem; color: #8a8a8a; font-size: 0.78rem; line-height: 1.35; }
 
     .start {
       display: grid;
@@ -81,6 +77,7 @@
 
     h2 { margin: 1.35rem 0 0.3rem; font-size: 1rem; font-weight: 650; }
     .note { margin: 0 0 0.7rem; color: #8a8a8a; font-size: 0.86rem; line-height: 1.4; }
+    .note a { color: #bdbdbd; text-decoration: underline; text-underline-offset: 2px; }
 
     .grid {
       display: grid;
@@ -101,7 +98,6 @@
       font-size: 0.65rem; letter-spacing: 0.06em; text-transform: uppercase;
       color: #8a8a8a; border: 1px solid #222; border-radius: 999px; padding: 0.1rem 0.4rem;
     }
-    .badge.deck { color: #e6b84d; border-color: #3a3220; }
 
     details.more {
       margin: 0.85rem 0 0;
@@ -127,33 +123,32 @@
       padding: 0.3rem 0.65rem; cursor: pointer; font: inherit; font-size: 0.85rem;
     }
     .donate button:hover { border-color: #555; }
+    .status {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+    }
     .foot { margin-top: 1.15rem; font-size: 0.8rem; color: #8a8a8a; }
     .foot a { color: #bdbdbd; }
+
+    a:focus-visible, button:focus-visible, summary:focus-visible {
+      outline: 2px solid #9b8cff;
+      outline-offset: 2px;
+    }
   </style>
 </head>
-<body>
-  <div class="wrap">
+<body data-ihmb-site="surveys" data-ihmb-no-donate>
+  <a class="skip" href="#start">Skip to surveys</a>
+  <main class="wrap" id="top">
     <p class="eyebrow"><a href="/">ihelpmaybe</a> · learn the network</p>
-    <h1>Surveys &amp; Slides</h1>
+    <h1>Surveys</h1>
     <p class="lede">
-      One site, two jobs. <strong>Surveys</strong> = answer a short Google Form (start with Demand, then Talent).
-      <strong>Slides</strong> = download a teaching deck (same talks that lived in the private presentations folder).
+      Answer a short Google Form. Start with <strong>Demand</strong>, then <strong>Talent</strong>.
+      Keep going in order — optional lanes only if they match you.
     </p>
+    <p class="nfa">Not financial advice. Do not paste seed phrases or exact balances into any form.</p>
 
-    <div class="lanes" role="tablist" aria-label="Choose lane">
-      <button type="button" class="lane active" data-tab="surveys" role="tab" aria-selected="true">
-        <p class="k">Lane A</p>
-        <p class="t">Surveys</p>
-        <p class="d">Tell us what you need / can do. Two forms first — then optional lanes.</p>
-      </button>
-      <button type="button" class="lane" data-tab="slides" role="tab" aria-selected="false">
-        <p class="k">Lane B</p>
-        <p class="t">Slides</p>
-        <p class="d">PowerPoint decks + spoken scripts. Start with the router deck.</p>
-      </button>
-    </div>
-
-    <section class="panel on" id="panel-surveys" role="tabpanel">
+    <section id="start" aria-labelledby="start-heading">
+      <h2 id="start-heading" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">Start here</h2>
       <div class="start">
         <a class="primary" href="https://docs.google.com/forms/d/e/1FAIpQLSff-qybKWbKD43f5UrD3lo69XCHpebdV9qi_-3vcrO9mebssg/viewform" target="_blank" rel="noopener">
           <span class="step">Start here · step 1</span>
@@ -168,54 +163,49 @@
           <span class="go">Open Google Form →</span>
         </a>
       </div>
-
-      <h2>Keep going (in order)</h2>
-      <p class="note">Only after 1–2. Same forms as <a href="/questionnaires/">/questionnaires/</a>.</p>
-      <div class="grid" id="ranked"></div>
-
-      <details class="more">
-        <summary>Optional lanes (only if that’s you)</summary>
-        <p class="note" style="margin-top:0.55rem">Skip these unless the lane matches you.</p>
-        <div class="grid" id="optional"></div>
-      </details>
     </section>
 
-    <section class="panel" id="panel-slides" role="tabpanel" hidden>
-      <div class="start">
-        <a class="primary" href="decks/deck-index.pptx">
-          <span class="step">Start here · router</span>
-          <span class="name">Deck index</span>
-          <span class="why">Which talk to open next — mechanics vs product vs outfit. One deck per person.</span>
-          <span class="go">Download PowerPoint →</span>
-        </a>
-        <a class="secondary" href="speeches/deck-index.md">
-          <span class="step">Spoken track</span>
-          <span class="name">Deck index speech</span>
-          <span class="why">Plain-English walkthrough for the router. Open in any text viewer.</span>
-          <span class="go">Open speech →</span>
-        </a>
+    <h2>Keep going (in order)</h2>
+    <p class="note">Only after 1–2. Same forms as <a href="/questionnaires/">/questionnaires/</a>.</p>
+    <div class="grid" id="ranked">
+      <noscript>
+        <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSdK2a4TzXWuX5rDIFjuqWnHsN8fCrLmLWAJCVUlSc8-Z2nw4A/viewform" target="_blank" rel="noopener"><span class="rank">3</span><span class="name">Projects</span><span class="desc">Last user · pay · ONE unblock · triage</span><span class="badge">Google Form</span></a>
+        <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLScRnWQZ4PZNXfd70KinLIovigAqjjt-aq816EDnGpAgMddWLQ/viewform" target="_blank" rel="noopener"><span class="rank">4</span><span class="name">Content / Media</span><span class="desc">ONE explainer · finish / rage-quit · film slate</span><span class="badge">Google Form</span></a>
+        <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSez0Ds2rfBLhEByq397-59qRZ3_Xg8zwmtX4TBBfexNafFlGA/viewform" target="_blank" rel="noopener"><span class="rank">5</span><span class="name">Education</span><span class="desc">ONE class outcome · show-up · take or teach</span><span class="badge">Google Form</span></a>
+        <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSdfEMsaMNnG4ihuUEnsuoJtIaKC2OuTEVMx5QfEumIjGRMQCQ/viewform" target="_blank" rel="noopener"><span class="rank">6</span><span class="name">Onboarding / Rails</span><span class="desc">First 24h · broken step · pay for guided fix</span><span class="badge">Google Form</span></a>
+        <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLScTI1nHq_OrG3H2Iv0m5dHG2W7zJ0nAxVKB4wZZmSegmqmR4A/viewform" target="_blank" rel="noopener"><span class="rank">7</span><span class="name">Safety / Scams</span><span class="desc">Near-miss · ONE tool · pay · inverse</span><span class="badge">Google Form</span></a>
+        <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSdHoK-6EUVpVAXruBxL6Yhm7pkeRkQ1_kf49mP__Q3HIikV0w/viewform" target="_blank" rel="noopener"><span class="rank">8</span><span class="name">DeFi / Yield</span><span class="desc">Last capital action · ONE pain · pay</span><span class="badge">Google Form</span></a>
+        <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSfgoRqYjg99KoY6Kc8lt0GEX6m9YpyE_l35MTnTEoYxXEObog/viewform" target="_blank" rel="noopener"><span class="rank">9</span><span class="name">Pulse Products</span><span class="desc">Weekly open · abandon · pay for gap</span><span class="badge">Google Form</span></a>
+        <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSeOl4HEefmbCU4Rzn_rP11eRqyHAI_S2in63Ax3KyrOL-7NLg/viewform" target="_blank" rel="noopener"><span class="rank">10</span><span class="name">Pump.tires</span><span class="desc">Last open · ONE pain · pay for fix</span><span class="badge">Google Form</span></a>
+        <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSe53LGwEz8LpKynHCGOlqFsAhY5MgZgR-8PmCv3fh-5ISkqow/viewform" target="_blank" rel="noopener"><span class="rank">11</span><span class="name">NFTs / Art</span><span class="desc">Last Pulse NFT action · ONE drop · intros</span><span class="badge">Google Form</span></a>
+      </noscript>
+    </div>
+
+    <details class="more">
+      <summary>Optional lanes (only if that’s you)</summary>
+      <p class="note" style="margin-top:0.55rem">Skip these unless the lane matches you.</p>
+      <div class="grid" id="optional">
+        <noscript>
+          <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSc0GuTmYtBk2HfMEYMSbcklbJq5BDUXWOy-6PqvsGyLPQxm8A/viewform" target="_blank" rel="noopener"><span class="name">Referral</span><span class="desc">Last share · ONE offer · ready to push</span><span class="badge">Google Form</span></a>
+          <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLScSvLQke7hTvI-maW6XVHhNY3XdDS56eNRXB6SKG0Y8fQrppw/viewform" target="_blank" rel="noopener"><span class="name">Data</span><span class="desc">Last open · ONE gap · pay for the view</span><span class="badge">Google Form</span></a>
+          <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSdj674TWuVKIZMB_QAwMycVIzYQyt-dZTemBoW4l3Ja5GA3VQ/viewform" target="_blank" rel="noopener"><span class="name">Creators / Cam</span><span class="desc">18+ tip rails · last tip · ONE rail change</span><span class="badge">Google Form</span></a>
+          <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSfyAcxAw7epJHnbt4WLCL-GvGkAfJDsjWXN0AaQkFoL6lKCow/viewform" target="_blank" rel="noopener"><span class="name">Reach</span><span class="desc">Cohort / contact (feeds Demand)</span><span class="badge">Google Form</span></a>
+          <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSc_OCaGaS-vVfR6CKtp4k_2VDgxV-d9DDgtVfpPVX2d7jNdLQ/viewform" target="_blank" rel="noopener"><span class="name">Heartbeat</span><span class="desc">Motion (feeds Demand)</span><span class="badge">Google Form</span></a>
+          <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSejXtHCBLu84ZMUfH346zhKY5U8tdTkCmzH-x58H-sTQVo-UA/viewform" target="_blank" rel="noopener"><span class="name">Collaboration</span><span class="desc">Feeds Talent</span><span class="badge">Google Form</span></a>
+          <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSfPm01kY2ExGHJXWvmpoCbEpP3iI6wdWdDROWbwW_8ZuSe3Hg/viewform" target="_blank" rel="noopener"><span class="name">Hardware</span><span class="desc">Devices — deposit vs pallet fantasy</span><span class="badge">Google Form</span></a>
+        </noscript>
       </div>
-
-      <h2>Mechanics (how it works)</h2>
-      <p class="note">Rules / constants — not price theater.</p>
-      <div class="grid" id="decks-mechanics"></div>
-
-      <h2>Products (what to open next)</h2>
-      <p class="note">Hub literacy and the tools we ship.</p>
-      <div class="grid" id="decks-products"></div>
-
-      <h2>Outfit</h2>
-      <p class="note">How the group ships.</p>
-      <div class="grid" id="decks-outfit"></div>
-    </section>
+    </details>
 
     <div class="donate" id="donate">
       <span class="donate-label">Donate (PLS / PulseChain)</span>
       <code id="addr">loading…</code>
       <button type="button" id="copy">Copy</button>
+      <span class="status" id="donate-status" aria-live="polite"></span>
     </div>
-    <div id="ihmb-footer"></div>
-  </div>
+    <p class="foot">Teaching decks stay private. Public face is surveys only. · <a href="/">Hub</a></p>
+    <div id="ihmb-footer" data-ihmb-site="surveys" data-ihmb-no-donate></div>
+  </main>
 
   <script src="https://ihelpmaybe.github.io/donate-resolve.js"></script>
   <script>
@@ -240,27 +230,6 @@
       { name: "Hardware", desc: "Devices — deposit vs pallet fantasy", href: "https://docs.google.com/forms/d/e/1FAIpQLSfPm01kY2ExGHJXWvmpoCbEpP3iI6wdWdDROWbwW_8ZuSe3Hg/viewform" }
     ];
 
-    const decksMechanics = [
-      { name: "HEX mechanics", desc: "Lock days · shares · daily pool · early/late end", file: "HEX-mechanics.pptx", speech: "hex-mechanics.md" },
-      { name: "PulseChain mechanics", desc: "Snapshot · same address ≠ same ledger · PLS fees", file: "PulseChain-mechanics.pptx", speech: "pulsechain-mechanics.md" },
-      { name: "Liquid Loans", desc: "PLS in → USDL out · ICR/TCR · liquidation", file: "LiquidLoans-mechanics.pptx", speech: "liquid-loans-mechanics.md" },
-      { name: "Hedron / Icosa", desc: "HDRN mint · ICSA · HSI / loan path", file: "hedron-icosa.pptx", speech: "hedron-icosa.md" },
-      { name: "Garden image class", desc: "Plate → edit → look → store the winner prompt", file: "Garden-image-class.pptx", speech: "garden-image-class.md" }
-    ];
-    const decksProducts = [
-      { name: "ihelpmaybe hub", desc: "Read the button: Live / Peek / download / GitHub", file: "ihelpmaybe-hub.pptx", speech: "ihelpmaybe-hub.md" },
-      { name: "Pulse Sandbox", desc: "Private desk · one true money path · shelf badges", file: "pulse-sandbox.pptx", speech: "pulse-sandbox.md" },
-      { name: "Pulse Perch", desc: "App → Connect → bridge → Trezor", file: "pulse-perch.pptx", speech: "pulse-perch.md" },
-      { name: "Heart’s Archive", desc: "Gallery read/tip · Press/Studio publish · A1 bids", file: "hearts-archive.pptx", speech: "hearts-archive.md" },
-      { name: "Sell School", desc: "Belief → proof → product → one-minute drill", file: "sellhex-school.pptx", speech: "sellhex-school.md" },
-      { name: "Pulse Heartbeat", desc: "RPC uptime board — does not move money", file: "pulse-heartbeat.pptx", speech: "pulse-heartbeat.md" },
-      { name: "PulseTEXT", desc: "Tip send page · honest Peek until relay is set", file: "pulsetext.pptx", speech: "pulsetext.md" },
-      { name: "Just The Tip", desc: "Live tip app · project jar ≠ streamer address", file: "just-the-tip.pptx", speech: "just-the-tip.md" }
-    ];
-    const decksOutfit = [
-      { name: "The Outfit", desc: "Maker / checker / publisher · finish = stranger can use it", file: "the-outfit.pptx", speech: "the-outfit.md" }
-    ];
-
     function esc(s) {
       return String(s ?? "")
         .replace(/&/g, "&amp;")
@@ -283,70 +252,26 @@
       return a;
     }
 
-    function deckCard(d) {
-      const wrap = document.createElement("div");
-      wrap.className = "card";
-      const ppt = document.createElement("a");
-      ppt.href = "decks/" + encodeURIComponent(d.file).replace(/%2F/gi, "/");
-      ppt.style.textDecoration = "none";
-      ppt.style.color = "inherit";
-      ppt.innerHTML =
-        '<span class="name">' + esc(d.name) + "</span>" +
-        '<span class="desc">' + esc(d.desc) + "</span>" +
-        '<span class="badge deck">PowerPoint</span>';
-      wrap.appendChild(ppt);
-      if (d.speech) {
-        const sp = document.createElement("a");
-        sp.href = "speeches/" + d.speech;
-        sp.className = "desc";
-        sp.style.marginTop = "0.15rem";
-        sp.textContent = "Speech (markdown)";
-        wrap.appendChild(sp);
-      }
-      return wrap;
-    }
-
-    ranked.forEach((d) => document.getElementById("ranked").appendChild(formCard(d)));
-    optional.forEach((d) => document.getElementById("optional").appendChild(formCard(d)));
-    decksMechanics.forEach((d) => document.getElementById("decks-mechanics").appendChild(deckCard(d)));
-    decksProducts.forEach((d) => document.getElementById("decks-products").appendChild(deckCard(d)));
-    decksOutfit.forEach((d) => document.getElementById("decks-outfit").appendChild(deckCard(d)));
-
-    const tabs = document.querySelectorAll(".lane");
-    const panels = {
-      surveys: document.getElementById("panel-surveys"),
-      slides: document.getElementById("panel-slides")
-    };
-    function showTab(id) {
-      tabs.forEach((btn) => {
-        const on = btn.dataset.tab === id;
-        btn.classList.toggle("active", on);
-        btn.setAttribute("aria-selected", on ? "true" : "false");
-      });
-      Object.keys(panels).forEach((key) => {
-        const on = key === id;
-        panels[key].classList.toggle("on", on);
-        panels[key].hidden = !on;
-      });
-      try { history.replaceState(null, "", "#" + id); } catch (_) {}
-    }
-    tabs.forEach((btn) => btn.addEventListener("click", () => showTab(btn.dataset.tab)));
-    const hash = (location.hash || "").replace(/^#/, "");
-    if (hash === "slides" || hash === "decks") showTab("slides");
-    else showTab("surveys");
+    const rankedEl = document.getElementById("ranked");
+    const optionalEl = document.getElementById("optional");
+    rankedEl.querySelectorAll("noscript").forEach((n) => n.remove());
+    optionalEl.querySelectorAll("noscript").forEach((n) => n.remove());
+    ranked.forEach((d) => rankedEl.appendChild(formCard(d)));
+    optional.forEach((d) => optionalEl.appendChild(formCard(d)));
 
     const fallback = "0x64fB4919D9336a059cbD5F4428E319d0F232F64d";
     const addrEl = document.getElementById("addr");
     const copyBtn = document.getElementById("copy");
+    const statusEl = document.getElementById("donate-status");
     let addr = fallback;
     function short(a) { return a.slice(0, 6) + "…" + a.slice(-4); }
     function setAddr(a) {
       addr = a;
       addrEl.textContent = short(a);
       addrEl.title = a;
+      if (statusEl) statusEl.textContent = "Donate address ready";
     }
     setAddr(fallback);
-    // Ed25519-verified tip (same rules as footer.js) — unsigned donate.json never wins
     const resolve =
       typeof ihmbResolveDonate === "function"
         ? ihmbResolveDonate()
@@ -355,13 +280,20 @@
       .then((tip) => {
         if (tip && tip.address) setAddr(String(tip.address));
       })
-      .catch(() => {});
+      .catch(() => {
+        if (statusEl) statusEl.textContent = "Using packaged donate address";
+      });
     copyBtn.addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText(addr);
         copyBtn.textContent = "Copied";
+        if (statusEl) statusEl.textContent = "Address copied";
         setTimeout(() => { copyBtn.textContent = "Copy"; }, 1400);
-      } catch (_) {}
+      } catch (_) {
+        copyBtn.textContent = "Copy failed";
+        if (statusEl) statusEl.textContent = "Copy failed — select the address manually";
+        setTimeout(() => { copyBtn.textContent = "Copy"; }, 1800);
+      }
     });
   </script>
   <script src="/footer.js" defer></script>

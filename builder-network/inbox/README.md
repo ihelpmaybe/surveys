@@ -18,3 +18,10 @@ Collect → join → score → act. Sheets are SoT; this folder is the operator 
 4. Desk **Network** tab triages lanes; outcomes → `matched/` or `parked/`
 
 See `../HARVEST.md` · rubric `../match-rubric.json` (v4).
+
+## Never commit live PII
+
+- Real Sheet CSV / non-example packets stay **local**.
+- `.gitignore` blocks `csv-drop/*.csv`, `incoming/*.json`, and live `packet-*.json` under scrubbed/matched/parked.
+- Tracked fixtures must use `@example.com` only (see `AGENTS.md`).
+- Before commit: `git status` the inbox folders — if a real email join key appears in a path, stop.
