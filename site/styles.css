@@ -604,33 +604,6 @@ html[data-theme="hex"] .chat:focus-visible {
   color: var(--muted);
   font-size: 0.9rem;
 }
-.donate {
-  margin: 0.35rem 0 0;
-  padding: 0.75rem 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem 0.85rem;
-  align-items: center;
-  font-size: 0.82rem;
-}
-.donate-label { color: #e6b84d; font-weight: 650; }
-.donate code { color: #cfcfcf; word-break: break-all; }
-.donate button {
-  background: var(--chip);
-  color: var(--fg);
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  padding: 0.25rem 0.55rem;
-  cursor: pointer;
-  font: inherit;
-  font-size: 0.8rem;
-}
-.donate button:hover { border-color: var(--accent); }
-.status {
-  position: absolute;
-  width: 1px; height: 1px; padding: 0; margin: -1px;
-  overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
-}
 .pill.network { color: var(--accent); }
 .pill.face { color: #c4b5fd; }
 .pill.rank {
