@@ -24,10 +24,16 @@ Not financial advice. Teaching decks/speeches stay in private `presentations/` (
 
 ```powershell
 Copy-Item surveys\site\index.html ihelpmaybe.github.io\surveys\index.html -Force
+Copy-Item surveys\site\catalog.json ihelpmaybe.github.io\surveys\catalog.json -Force
+Copy-Item surveys\site\app.js ihelpmaybe.github.io\surveys\app.js -Force
+Copy-Item surveys\site\styles.css ihelpmaybe.github.io\surveys\styles.css -Force
+Copy-Item surveys\site\assets\* ihelpmaybe.github.io\surveys\assets\ -Force
 Copy-Item surveys\site\og.png ihelpmaybe.github.io\surveys\og.png -Force
 Copy-Item surveys\site\robots.txt ihelpmaybe.github.io\surveys\robots.txt -Force
 Copy-Item surveys\site\sitemap.xml ihelpmaybe.github.io\surveys\sitemap.xml -Force
 # then push surveys + ihelpmaybe.github.io — do not copy decks/ or speeches/ to Pages
+# rebuild catalog from satellites + face map:
+#   powershell -NoProfile -File surveys\scripts\build-catalog.ps1
 ```
 
 ## Local preview

@@ -3,8 +3,8 @@
 One Form per section. Same contact handles across slices = join key.  
 Big Network form left intact. Unblock stays separate.
 
-**Portfolio (2026-11-26):** Hub features Tier A+B only (Demand · Talent · Unblock · Projects + lanes).  
-Tier C Forms stay live (no delete) but are unfeatured — see `../suite/MERGE-MAP.md`.
+**Hub catalog (2026-12-12):** Public `/surveys/` lists **all** live Forms — network satellites + specialty + unblock + product face surveys (`site/catalog.json`, rebuilt via `scripts/build-catalog.ps1`).  
+Start-here order is still Demand → Talent. MERGE field history: `../suite/MERGE-MAP.md`.
 
 Created: 2026-11-25 via `createAllNetworkSatellites`
 

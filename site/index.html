@@ -1,28 +1,34 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" style="background:#000;color-scheme:dark">
 <head>
   <meta charset="utf-8" />
+  <style>html,body{background:#000!important;color:#e8e8e8;margin:0}#wall,.ghost,.foot{background:#000}</style>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#000000" />
-  <style>html,body{background:#000;color:#e8e8e8;margin:0}</style>
   <title>Surveys — PulseChain / HEX | ihelpmaybe</title>
-  <meta name="description" content="Easy PulseChain network surveys (start Demand → Talent). Tip jar on this page. Not financial advice." />
+  <meta name="description" content="All PulseChain / HEX surveys in one place — network lanes and product face feedback. Start Demand → Talent. Not financial advice." />
   <meta name="keywords" content="PulseChain, HEX, surveys, questionnaires, ihelpmaybe" />
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://ihelpmaybe.github.io/surveys/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="ihelpmaybe" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="Surveys — PulseChain / HEX" />
-  <meta property="og:description" content="Start with Demand → Talent. Tip jar included. Not financial advice." />
+  <meta property="og:description" content="All surveys: network lanes + product face feedback. Start Demand → Talent. Not financial advice." />
   <meta property="og:url" content="https://ihelpmaybe.github.io/surveys/" />
   <meta property="og:image" content="https://ihelpmaybe.github.io/surveys/og.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Surveys — PulseChain / HEX" />
-  <meta name="twitter:description" content="Start with Demand → Talent. Not financial advice." />
+  <meta name="twitter:description" content="All surveys in one place. Start Demand → Talent. Not financial advice." />
   <meta name="twitter:image" content="https://ihelpmaybe.github.io/surveys/og.png" />
+  <link rel="icon" href="./assets/favicon.png" type="image/png" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="stylesheet" href="./styles.css?v=2" />
+  <link rel="stylesheet" href="https://ihelpmaybe.github.io/footer.css?v=14" />
+  <link rel="stylesheet" href="https://ihelpmaybe.github.io/kit/guide-bars.css?v=2" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -30,272 +36,70 @@
     "name": "Surveys",
     "alternateName": "ihelpmaybe Surveys",
     "url": "https://ihelpmaybe.github.io/surveys/",
-    "description": "PulseChain / HEX network surveys. Start Demand, then Talent. Not financial advice.",
+    "description": "All PulseChain / HEX surveys — network lanes and product face feedback. Start Demand, then Talent. Not financial advice.",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Any",
     "isPartOf": { "@type": "WebSite", "name": "ihelpmaybe", "url": "https://ihelpmaybe.github.io/" },
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
   }
   </script>
-  <style>
-    html, body { margin: 0; background: #000; color: #e8e8e8; font-family: "Segoe UI", system-ui, sans-serif; }
-    a { color: inherit; }
-    .skip {
-      position: absolute; left: -9999px; top: 0;
-      background: #16122a; color: #e8e8e8; padding: 0.55rem 0.85rem;
-      border: 1px solid #6e5cff; border-radius: 8px; z-index: 20; text-decoration: none;
-    }
-    .skip:focus { left: 0.75rem; top: 0.75rem; }
-    .wrap { max-width: 1180px; margin: 0 auto; padding: 1.1rem clamp(1rem, 3vw, 2rem) 3rem; }
-    .eyebrow { margin: 0 0 0.35rem; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: #8a8a8a; }
-    .eyebrow a { color: #d0d0d0; text-decoration: underline; text-underline-offset: 2px; }
-    .eyebrow a:hover { color: #e8e8e8; }
-    h1 { margin: 0 0 0.35rem; font-size: clamp(1.55rem, 3vw, 2.05rem); letter-spacing: -0.02em; }
-    .lede { margin: 0 0 1rem; color: #8a8a8a; line-height: 1.45; max-width: 42rem; }
-    .lede strong { color: #e8e8e8; }
-    .nfa { margin: 0 0 1.15rem; color: #8a8a8a; font-size: 0.78rem; line-height: 1.35; }
-
-    .start {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 0.75rem;
-      margin: 0 0 1.15rem;
-    }
-    .start a {
-      display: flex; flex-direction: column; gap: 0.3rem; text-decoration: none;
-      border-radius: 14px; padding: 1.05rem 1.1rem; border: 1px solid #333; background: #0c0c0c;
-      min-height: 7.5rem;
-    }
-    .start a.primary { border-color: #6e5cff; background: linear-gradient(160deg, #16122a, #0a0a0a 55%); }
-    .start a.primary:hover { border-color: #9b8cff; }
-    .start a.secondary { border-color: #3a3a3a; }
-    .start a.secondary:hover { border-color: #555; }
-    .start .step { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: #9b8cff; }
-    .start .name { font-size: 1.25rem; font-weight: 700; }
-    .start .why { color: #8a8a8a; font-size: 0.88rem; line-height: 1.4; }
-    .start .go { margin-top: auto; font-size: 0.8rem; font-weight: 650; color: #cfcfcf; }
-
-    h2 { margin: 1.35rem 0 0.3rem; font-size: 1rem; font-weight: 650; }
-    .note { margin: 0 0 0.7rem; color: #8a8a8a; font-size: 0.86rem; line-height: 1.4; }
-    .note a { color: #bdbdbd; text-decoration: underline; text-underline-offset: 2px; }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-      gap: 0.6rem;
-    }
-    .card {
-      display: flex; flex-direction: column; gap: 0.28rem;
-      background: #0a0a0a; border: 1px solid #222; border-radius: 10px;
-      padding: 0.8rem 0.85rem; text-decoration: none; min-height: 0;
-    }
-    .card:hover { border-color: #3a3a3a; }
-    .rank { font-size: 0.72rem; color: #9b8cff; font-variant-numeric: tabular-nums; }
-    .name { font-weight: 650; font-size: 0.95rem; }
-    .desc { font-size: 0.78rem; color: #8a8a8a; line-height: 1.35; }
-    .badge {
-      align-self: flex-start; margin-top: 0.15rem;
-      font-size: 0.65rem; letter-spacing: 0.06em; text-transform: uppercase;
-      color: #8a8a8a; border: 1px solid #222; border-radius: 999px; padding: 0.1rem 0.4rem;
-    }
-
-    details.more {
-      margin: 0.85rem 0 0;
-      border: 1px solid #222; border-radius: 10px; background: #080808;
-      padding: 0.55rem 0.75rem 0.75rem;
-    }
-    details.more > summary {
-      cursor: pointer; font-weight: 650; color: #cfcfcf; list-style: none;
-      padding: 0.35rem 0;
-    }
-    details.more > summary::-webkit-details-marker { display: none; }
-    details.more > summary::after { content: " ▾"; color: #8a8a8a; font-weight: 400; }
-    details.more[open] > summary::after { content: " ▴"; }
-
-    .donate {
-      margin: 1.6rem 0 0; padding: 0.9rem 1rem; border: 1px solid #2a2a2a; border-radius: 10px;
-      background: #0a0a0a; display: flex; flex-wrap: wrap; gap: 0.55rem 1rem; align-items: center;
-    }
-    .donate-label { color: #e6b84d; font-weight: 650; font-size: 0.9rem; }
-    .donate code { font-size: 0.85rem; color: #cfcfcf; word-break: break-all; }
-    .donate button {
-      background: #151515; color: #e8e8e8; border: 1px solid #333; border-radius: 6px;
-      padding: 0.3rem 0.65rem; cursor: pointer; font: inherit; font-size: 0.85rem;
-    }
-    .donate button:hover { border-color: #555; }
-    .status {
-      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
-      overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
-    }
-    .foot { margin-top: 1.15rem; font-size: 0.8rem; color: #8a8a8a; }
-    .foot a { color: #bdbdbd; }
-
-    a:focus-visible, button:focus-visible, summary:focus-visible {
-      outline: 2px solid #9b8cff;
-      outline-offset: 2px;
-    }
-  </style>
 </head>
-<body data-ihmb-site="surveys" data-ihmb-no-donate>
-  <a class="skip" href="#start">Skip to surveys</a>
-  <main class="wrap" id="top">
-    <p class="eyebrow"><a href="/">ihelpmaybe</a> · learn the network</p>
-    <h1>Surveys</h1>
-    <p class="lede">
-      Answer a short Google Form. Start with <strong>Demand</strong>, then <strong>Talent</strong>.
-      Keep going in order — optional lanes only if they match you.
-    </p>
-    <p class="nfa">Not financial advice. Do not paste seed phrases or exact balances into any form.</p>
-
-    <section id="start" aria-labelledby="start-heading">
-      <h2 id="start-heading" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">Start here</h2>
-      <div class="start">
-        <a class="primary" href="https://docs.google.com/forms/d/e/1FAIpQLSff-qybKWbKD43f5UrD3lo69XCHpebdV9qi_-3vcrO9mebssg/viewform" target="_blank" rel="noopener">
-          <span class="step">Start here · step 1</span>
-          <span class="name">Demand</span>
-          <span class="why">What you’d pay for · the one tool you want · the want you can say out loud.</span>
-          <span class="go">Open Google Form →</span>
-        </a>
-        <a class="secondary" href="https://docs.google.com/forms/d/e/1FAIpQLScYrXLa-fmQO6vULwF7I4q8hz3SvxgRrUND2L92Y8BtfuLu3w/viewform" target="_blank" rel="noopener">
-          <span class="step">Then · step 2</span>
-          <span class="name">Talent</span>
-          <span class="why">What you can prove · hours · deal shapes · who you’d introduce.</span>
-          <span class="go">Open Google Form →</span>
-        </a>
-      </div>
-    </section>
-
-    <h2>Keep going (in order)</h2>
-    <p class="note">Only after 1–2. Same forms as <a href="/questionnaires/">/questionnaires/</a>.</p>
-    <div class="grid" id="ranked">
-      <noscript>
-        <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSdK2a4TzXWuX5rDIFjuqWnHsN8fCrLmLWAJCVUlSc8-Z2nw4A/viewform" target="_blank" rel="noopener"><span class="rank">3</span><span class="name">Projects</span><span class="desc">Last user · pay · ONE unblock · triage</span><span class="badge">Google Form</span></a>
-        <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLScRnWQZ4PZNXfd70KinLIovigAqjjt-aq816EDnGpAgMddWLQ/viewform" target="_blank" rel="noopener"><span class="rank">4</span><span class="name">Content / Media</span><span class="desc">ONE explainer · finish / rage-quit · film slate</span><span class="badge">Google Form</span></a>
-        <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSez0Ds2rfBLhEByq397-59qRZ3_Xg8zwmtX4TBBfexNafFlGA/viewform" target="_blank" rel="noopener"><span class="rank">5</span><span class="name">Education</span><span class="desc">ONE class outcome · show-up · take or teach</span><span class="badge">Google Form</span></a>
-        <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSdfEMsaMNnG4ihuUEnsuoJtIaKC2OuTEVMx5QfEumIjGRMQCQ/viewform" target="_blank" rel="noopener"><span class="rank">6</span><span class="name">Onboarding / Rails</span><span class="desc">First 24h · broken step · pay for guided fix</span><span class="badge">Google Form</span></a>
-        <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLScTI1nHq_OrG3H2Iv0m5dHG2W7zJ0nAxVKB4wZZmSegmqmR4A/viewform" target="_blank" rel="noopener"><span class="rank">7</span><span class="name">Safety / Scams</span><span class="desc">Near-miss · ONE tool · pay · inverse</span><span class="badge">Google Form</span></a>
-        <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSdHoK-6EUVpVAXruBxL6Yhm7pkeRkQ1_kf49mP__Q3HIikV0w/viewform" target="_blank" rel="noopener"><span class="rank">8</span><span class="name">DeFi / Yield</span><span class="desc">Last capital action · ONE pain · pay</span><span class="badge">Google Form</span></a>
-        <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSfgoRqYjg99KoY6Kc8lt0GEX6m9YpyE_l35MTnTEoYxXEObog/viewform" target="_blank" rel="noopener"><span class="rank">9</span><span class="name">Pulse Products</span><span class="desc">Weekly open · abandon · pay for gap</span><span class="badge">Google Form</span></a>
-        <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSeOl4HEefmbCU4Rzn_rP11eRqyHAI_S2in63Ax3KyrOL-7NLg/viewform" target="_blank" rel="noopener"><span class="rank">10</span><span class="name">Pump.tires</span><span class="desc">Last open · ONE pain · pay for fix</span><span class="badge">Google Form</span></a>
-        <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSe53LGwEz8LpKynHCGOlqFsAhY5MgZgR-8PmCv3fh-5ISkqow/viewform" target="_blank" rel="noopener"><span class="rank">11</span><span class="name">NFTs / Art</span><span class="desc">Last Pulse NFT action · ONE drop · intros</span><span class="badge">Google Form</span></a>
-      </noscript>
+<body data-ihmb-site="surveys" data-ihmb-no-donate style="background:#000;color:#e8e8e8;margin:0">
+  <header class="board-chrome" id="lt-guide-bars" aria-label="Live prices and news">
+    <div class="ticker" id="lt-live-bar" hidden>
+      <div class="ticker-track" id="lt-live-track"></div>
     </div>
-
-    <details class="more">
-      <summary>Optional lanes (only if that’s you)</summary>
-      <p class="note" style="margin-top:0.55rem">Skip these unless the lane matches you.</p>
-      <div class="grid" id="optional">
-        <noscript>
-          <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSc0GuTmYtBk2HfMEYMSbcklbJq5BDUXWOy-6PqvsGyLPQxm8A/viewform" target="_blank" rel="noopener"><span class="name">Referral</span><span class="desc">Last share · ONE offer · ready to push</span><span class="badge">Google Form</span></a>
-          <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLScSvLQke7hTvI-maW6XVHhNY3XdDS56eNRXB6SKG0Y8fQrppw/viewform" target="_blank" rel="noopener"><span class="name">Data</span><span class="desc">Last open · ONE gap · pay for the view</span><span class="badge">Google Form</span></a>
-          <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSdj674TWuVKIZMB_QAwMycVIzYQyt-dZTemBoW4l3Ja5GA3VQ/viewform" target="_blank" rel="noopener"><span class="name">Creators / Cam</span><span class="desc">18+ tip rails · last tip · ONE rail change</span><span class="badge">Google Form</span></a>
-          <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSfyAcxAw7epJHnbt4WLCL-GvGkAfJDsjWXN0AaQkFoL6lKCow/viewform" target="_blank" rel="noopener"><span class="name">Reach</span><span class="desc">Cohort / contact (feeds Demand)</span><span class="badge">Google Form</span></a>
-          <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSc_OCaGaS-vVfR6CKtp4k_2VDgxV-d9DDgtVfpPVX2d7jNdLQ/viewform" target="_blank" rel="noopener"><span class="name">Heartbeat</span><span class="desc">Motion (feeds Demand)</span><span class="badge">Google Form</span></a>
-          <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSejXtHCBLu84ZMUfH346zhKY5U8tdTkCmzH-x58H-sTQVo-UA/viewform" target="_blank" rel="noopener"><span class="name">Collaboration</span><span class="desc">Feeds Talent</span><span class="badge">Google Form</span></a>
-          <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSfPm01kY2ExGHJXWvmpoCbEpP3iI6wdWdDROWbwW_8ZuSe3Hg/viewform" target="_blank" rel="noopener"><span class="name">Hardware</span><span class="desc">Devices — deposit vs pallet fantasy</span><span class="badge">Google Form</span></a>
-        </noscript>
+    <div class="price-ticker">
+      <div class="price-crawl" aria-label="PulseChain prices">
+        <div class="ticker-track" id="lt-price-track"></div>
       </div>
-    </details>
+    </div>
+    <div class="news-ticker" id="lt-news-ticker">
+      <div class="news-crawl" aria-label="News">
+        <div class="ticker-track" id="lt-news-track" aria-live="polite"></div>
+      </div>
+    </div>
+  </header>
 
+  <header class="hero">
+    <div class="hero-inner">
+      <button type="button" class="hero-mark-btn" id="theme-toggle" aria-pressed="false" aria-label="Switch to HEX theme" title="Switch theme">
+        <img class="hero-mark" id="theme-mark" src="./assets/pulsechain.png" width="64" height="64" alt="" />
+      </button>
+      <div class="hero-copy">
+        <p class="eyebrow" id="theme-eyebrow">PulseChain</p>
+        <p class="brand">Surveys</p>
+        <p class="lede">All surveys — network lanes and product face feedback. Start Demand → Talent. Google Forms only.</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="wall" class="wall" aria-live="polite">
+    <div class="strip" role="search">
+      <span class="count" id="total-count">… surveys</span>
+      <span class="hint">Opens in a new tab</span>
+      <input type="search" id="q" placeholder="Search surveys…" autocomplete="off" enterkeyhint="search" aria-label="Search surveys" />
+      <span class="match" id="match-count" aria-live="polite"></span>
+    </div>
+    <p class="ghost" id="loading">Loading…</p>
+    <div id="catalog-root"></div>
+    <p class="empty" id="no-match" hidden>No surveys match that search.</p>
+  </main>
+
+  <footer class="foot">
+    <span>Not financial advice. Do not paste seed phrases or exact balances into any form.</span>
     <div class="donate" id="donate">
       <span class="donate-label">Donate (PLS / PulseChain)</span>
       <code id="addr">loading…</code>
       <button type="button" id="copy">Copy</button>
       <span class="status" id="donate-status" aria-live="polite"></span>
     </div>
-    <p class="foot">Teaching decks stay private. Public face is surveys only. · <a href="/">Hub</a></p>
-  </main>
+  </footer>
+
   <div id="ihmb-footer" data-ihmb-site="surveys" data-ihmb-no-donate></div>
-
   <script src="https://ihelpmaybe.github.io/donate-resolve.js"></script>
-  <script>
-    const ranked = [
-      { rank: 3, name: "Projects", desc: "Last user · pay · ONE unblock · triage", href: "https://docs.google.com/forms/d/e/1FAIpQLSdK2a4TzXWuX5rDIFjuqWnHsN8fCrLmLWAJCVUlSc8-Z2nw4A/viewform" },
-      { rank: 4, name: "Content / Media", desc: "ONE explainer · finish / rage-quit · film slate", href: "https://docs.google.com/forms/d/e/1FAIpQLScRnWQZ4PZNXfd70KinLIovigAqjjt-aq816EDnGpAgMddWLQ/viewform" },
-      { rank: 5, name: "Education", desc: "ONE class outcome · show-up · take or teach", href: "https://docs.google.com/forms/d/e/1FAIpQLSez0Ds2rfBLhEByq397-59qRZ3_Xg8zwmtX4TBBfexNafFlGA/viewform" },
-      { rank: 6, name: "Onboarding / Rails", desc: "First 24h · broken step · pay for guided fix", href: "https://docs.google.com/forms/d/e/1FAIpQLSdfEMsaMNnG4ihuUEnsuoJtIaKC2OuTEVMx5QfEumIjGRMQCQ/viewform" },
-      { rank: 7, name: "Safety / Scams", desc: "Near-miss · ONE tool · pay · inverse", href: "https://docs.google.com/forms/d/e/1FAIpQLScTI1nHq_OrG3H2Iv0m5dHG2W7zJ0nAxVKB4wZZmSegmqmR4A/viewform" },
-      { rank: 8, name: "DeFi / Yield", desc: "Last capital action · ONE pain · pay", href: "https://docs.google.com/forms/d/e/1FAIpQLSdHoK-6EUVpVAXruBxL6Yhm7pkeRkQ1_kf49mP__Q3HIikV0w/viewform" },
-      { rank: 9, name: "Pulse Products", desc: "Weekly open · abandon · pay for gap", href: "https://docs.google.com/forms/d/e/1FAIpQLSfgoRqYjg99KoY6Kc8lt0GEX6m9YpyE_l35MTnTEoYxXEObog/viewform" },
-      { rank: 10, name: "Pump.tires", desc: "Last open · ONE pain · pay for fix", href: "https://docs.google.com/forms/d/e/1FAIpQLSeOl4HEefmbCU4Rzn_rP11eRqyHAI_S2in63Ax3KyrOL-7NLg/viewform" },
-      { rank: 11, name: "NFTs / Art", desc: "Last Pulse NFT action · ONE drop · intros", href: "https://docs.google.com/forms/d/e/1FAIpQLSe53LGwEz8LpKynHCGOlqFsAhY5MgZgR-8PmCv3fh-5ISkqow/viewform" }
-    ];
-    const optional = [
-      { name: "Referral", desc: "Last share · ONE offer · ready to push", href: "https://docs.google.com/forms/d/e/1FAIpQLSc0GuTmYtBk2HfMEYMSbcklbJq5BDUXWOy-6PqvsGyLPQxm8A/viewform" },
-      { name: "Data", desc: "Last open · ONE gap · pay for the view", href: "https://docs.google.com/forms/d/e/1FAIpQLScSvLQke7hTvI-maW6XVHhNY3XdDS56eNRXB6SKG0Y8fQrppw/viewform" },
-      { name: "Creators / Cam", desc: "18+ tip rails · last tip · ONE rail change", href: "https://docs.google.com/forms/d/e/1FAIpQLSdj674TWuVKIZMB_QAwMycVIzYQyt-dZTemBoW4l3Ja5GA3VQ/viewform" },
-      { name: "Reach", desc: "Cohort / contact (feeds Demand)", href: "https://docs.google.com/forms/d/e/1FAIpQLSfyAcxAw7epJHnbt4WLCL-GvGkAfJDsjWXN0AaQkFoL6lKCow/viewform" },
-      { name: "Heartbeat", desc: "Motion (feeds Demand)", href: "https://docs.google.com/forms/d/e/1FAIpQLSc_OCaGaS-vVfR6CKtp4k_2VDgxV-d9DDgtVfpPVX2d7jNdLQ/viewform" },
-      { name: "Collaboration", desc: "Feeds Talent", href: "https://docs.google.com/forms/d/e/1FAIpQLSejXtHCBLu84ZMUfH346zhKY5U8tdTkCmzH-x58H-sTQVo-UA/viewform" },
-      { name: "Hardware", desc: "Devices — deposit vs pallet fantasy", href: "https://docs.google.com/forms/d/e/1FAIpQLSfPm01kY2ExGHJXWvmpoCbEpP3iI6wdWdDROWbwW_8ZuSe3Hg/viewform" }
-    ];
-
-    function esc(s) {
-      return String(s ?? "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
-    }
-
-    function formCard(d) {
-      const a = document.createElement("a");
-      a.className = "card";
-      a.href = d.href;
-      a.rel = "noopener";
-      a.target = "_blank";
-      a.innerHTML =
-        (d.rank != null ? '<span class="rank">' + esc(d.rank) + "</span>" : "") +
-        '<span class="name">' + esc(d.name) + "</span>" +
-        '<span class="desc">' + esc(d.desc) + "</span>" +
-        '<span class="badge">Google Form</span>';
-      return a;
-    }
-
-    const rankedEl = document.getElementById("ranked");
-    const optionalEl = document.getElementById("optional");
-    rankedEl.querySelectorAll("noscript").forEach((n) => n.remove());
-    optionalEl.querySelectorAll("noscript").forEach((n) => n.remove());
-    ranked.forEach((d) => rankedEl.appendChild(formCard(d)));
-    optional.forEach((d) => optionalEl.appendChild(formCard(d)));
-
-    const fallback = "0x64fB4919D9336a059cbD5F4428E319d0F232F64d";
-    const addrEl = document.getElementById("addr");
-    const copyBtn = document.getElementById("copy");
-    const statusEl = document.getElementById("donate-status");
-    let addr = fallback;
-    function short(a) { return a.slice(0, 6) + "…" + a.slice(-4); }
-    function setAddr(a) {
-      addr = a;
-      addrEl.textContent = short(a);
-      addrEl.title = a;
-      if (statusEl) statusEl.textContent = "Donate address ready";
-    }
-    setAddr(fallback);
-    const resolve =
-      typeof ihmbResolveDonate === "function"
-        ? ihmbResolveDonate()
-        : Promise.resolve({ address: fallback });
-    resolve
-      .then((tip) => {
-        if (tip && tip.address) setAddr(String(tip.address));
-      })
-      .catch(() => {
-        if (statusEl) statusEl.textContent = "Using packaged donate address";
-      });
-    copyBtn.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(addr);
-        copyBtn.textContent = "Copied";
-        if (statusEl) statusEl.textContent = "Address copied";
-        setTimeout(() => { copyBtn.textContent = "Copy"; }, 1400);
-      } catch (_) {
-        copyBtn.textContent = "Copy failed";
-        if (statusEl) statusEl.textContent = "Copy failed — select the address manually";
-        setTimeout(() => { copyBtn.textContent = "Copy"; }, 1800);
-      }
-    });
-  </script>
-  <script src="/footer.js" defer></script>
+  <script src="https://ihelpmaybe.github.io/footer.js?v=14" defer></script>
+  <script src="./app.js?v=2" defer></script>
+  <script src="https://ihelpmaybe.github.io/kit/guide-bars.js?v=7" defer></script>
 </body>
 </html>

@@ -1,0 +1,438 @@
+{
+    "v":  1,
+    "updated":  "2026-12-12",
+    "title":  "All surveys",
+    "count":  52,
+    "sections":  [
+                     {
+                         "id":  "start",
+                         "title":  "Start here",
+                         "note":  "Do these first.",
+                         "items":  [
+                                       {
+                                           "id":  "demand",
+                                           "name":  "Demand",
+                                           "desc":  "Ideas worth building · the one tool you want · what you would look forward to paying for.",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSff-qybKWbKD43f5UrD3lo69XCHpebdV9qi_-3vcrO9mebssg/viewform",
+                                           "group":  "network",
+                                           "rank":  1
+                                       },
+                                       {
+                                           "id":  "talent",
+                                           "name":  "Talent",
+                                           "desc":  "What you can prove · hours · deal shapes · who you would introduce.",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLScYrXLa-fmQO6vULwF7I4q8hz3SvxgRrUND2L92Y8BtfuLu3w/viewform",
+                                           "group":  "network",
+                                           "rank":  2
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "ordered",
+                         "title":  "Keep going (in order)",
+                         "note":  "After Demand and Talent.",
+                         "items":  [
+                                       {
+                                           "id":  "projects",
+                                           "name":  "Projects",
+                                           "desc":  "Last user · pay · ONE unblock · triage",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSdK2a4TzXWuX5rDIFjuqWnHsN8fCrLmLWAJCVUlSc8-Z2nw4A/viewform",
+                                           "group":  "network",
+                                           "rank":  3
+                                       },
+                                       {
+                                           "id":  "content_media",
+                                           "name":  "Content / Media",
+                                           "desc":  "ONE explainer · finish / rage-quit · film slate",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLScRnWQZ4PZNXfd70KinLIovigAqjjt-aq816EDnGpAgMddWLQ/viewform",
+                                           "group":  "network",
+                                           "rank":  4
+                                       },
+                                       {
+                                           "id":  "education",
+                                           "name":  "Education",
+                                           "desc":  "ONE class outcome · show-up · take or teach",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSez0Ds2rfBLhEByq397-59qRZ3_Xg8zwmtX4TBBfexNafFlGA/viewform",
+                                           "group":  "network",
+                                           "rank":  5
+                                       },
+                                       {
+                                           "id":  "onboarding_rails",
+                                           "name":  "Onboarding / Rails",
+                                           "desc":  "First 24h · broken step · pay for guided fix",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSdfEMsaMNnG4ihuUEnsuoJtIaKC2OuTEVMx5QfEumIjGRMQCQ/viewform",
+                                           "group":  "network",
+                                           "rank":  6
+                                       },
+                                       {
+                                           "id":  "safety_scams",
+                                           "name":  "Safety / Scams",
+                                           "desc":  "Near-miss · ONE tool · pay · inverse",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLScTI1nHq_OrG3H2Iv0m5dHG2W7zJ0nAxVKB4wZZmSegmqmR4A/viewform",
+                                           "group":  "network",
+                                           "rank":  7
+                                       },
+                                       {
+                                           "id":  "defi_yield",
+                                           "name":  "DeFi / Yield",
+                                           "desc":  "Last capital action · ONE pain · pay",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSdHoK-6EUVpVAXruBxL6Yhm7pkeRkQ1_kf49mP__Q3HIikV0w/viewform",
+                                           "group":  "network",
+                                           "rank":  8
+                                       },
+                                       {
+                                           "id":  "pulse_products",
+                                           "name":  "Pulse Products",
+                                           "desc":  "Weekly open · abandon · pay for gap",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSfgoRqYjg99KoY6Kc8lt0GEX6m9YpyE_l35MTnTEoYxXEObog/viewform",
+                                           "group":  "network",
+                                           "rank":  9
+                                       },
+                                       {
+                                           "id":  "pump_tires",
+                                           "name":  "Pump.tires",
+                                           "desc":  "Last open · ONE pain · pay for fix",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSeOl4HEefmbCU4Rzn_rP11eRqyHAI_S2in63Ax3KyrOL-7NLg/viewform",
+                                           "group":  "network",
+                                           "rank":  10
+                                       },
+                                       {
+                                           "id":  "nfts_art",
+                                           "name":  "NFTs / Art",
+                                           "desc":  "Last Pulse NFT action · ONE drop · intros",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSe53LGwEz8LpKynHCGOlqFsAhY5MgZgR-8PmCv3fh-5ISkqow/viewform",
+                                           "group":  "network",
+                                           "rank":  11
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "lanes",
+                         "title":  "More network lanes",
+                         "note":  "Optional — pick the lane that matches you.",
+                         "items":  [
+                                       {
+                                           "id":  "unblock",
+                                           "name":  "Unblock",
+                                           "desc":  "Stuck now — acute help door",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLScKQrCYXa-xvdrAy-peRWNbLbNRr33jBTqN8xzbs7KdSUF3Nw/viewform",
+                                           "group":  "network"
+                                       },
+                                       {
+                                           "id":  "referral",
+                                           "name":  "Referral",
+                                           "desc":  "Last share · ONE offer · ready to push",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSc0GuTmYtBk2HfMEYMSbcklbJq5BDUXWOy-6PqvsGyLPQxm8A/viewform",
+                                           "group":  "network"
+                                       },
+                                       {
+                                           "id":  "data",
+                                           "name":  "Data",
+                                           "desc":  "Last open · ONE gap · pay for the view",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLScSvLQke7hTvI-maW6XVHhNY3XdDS56eNRXB6SKG0Y8fQrppw/viewform",
+                                           "group":  "network"
+                                       },
+                                       {
+                                           "id":  "creators_cam",
+                                           "name":  "Creators / Cam",
+                                           "desc":  "18+ tip rails · last tip · ONE rail change",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSdj674TWuVKIZMB_QAwMycVIzYQyt-dZTemBoW4l3Ja5GA3VQ/viewform",
+                                           "group":  "network"
+                                       },
+                                       {
+                                           "id":  "permission",
+                                           "name":  "Reach",
+                                           "desc":  "Cohort / contact (feeds Demand)",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSfyAcxAw7epJHnbt4WLCL-GvGkAfJDsjWXN0AaQkFoL6lKCow/viewform",
+                                           "group":  "network"
+                                       },
+                                       {
+                                           "id":  "heartbeat",
+                                           "name":  "Heartbeat",
+                                           "desc":  "Motion (feeds Demand)",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSc_OCaGaS-vVfR6CKtp4k_2VDgxV-d9DDgtVfpPVX2d7jNdLQ/viewform",
+                                           "group":  "network"
+                                       },
+                                       {
+                                           "id":  "collab",
+                                           "name":  "Collaboration",
+                                           "desc":  "People and skills you want to connect",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSejXtHCBLu84ZMUfH346zhKY5U8tdTkCmzH-x58H-sTQVo-UA/viewform",
+                                           "group":  "network"
+                                       },
+                                       {
+                                           "id":  "incentives",
+                                           "name":  "Incentives",
+                                           "desc":  "Deal shapes · what you would build with resources",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSdiJfhw2nVPF5Svjzvcx7RNR94KRPe06Y7Z4wdsQnnbi_feEw/viewform",
+                                           "group":  "network"
+                                       },
+                                       {
+                                           "id":  "problems",
+                                           "name":  "Problems",
+                                           "desc":  "Recurring problem that could be a product",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSf5wfrBlfeniLzdfSH8NVap-CyTEAwZq_EpPa_LXa68b3LnVQ/viewform",
+                                           "group":  "network"
+                                       },
+                                       {
+                                           "id":  "skills_detail",
+                                           "name":  "Skills detail",
+                                           "desc":  "Tools · languages · stacks",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSerGX0t-RkC5SrSP9RdhU0sS0A_seAWjk1buf-FzoGjaI1viA/viewform",
+                                           "group":  "network"
+                                       },
+                                       {
+                                           "id":  "balance_sheet",
+                                           "name":  "Balance sheet",
+                                           "desc":  "Capital conditions (no amounts)",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLScfdRBqfCZ8bQ12B16KdphcnH9_pzMQCoIYfmo7iTJwYW50-w/viewform",
+                                           "group":  "network"
+                                       },
+                                       {
+                                           "id":  "hardware",
+                                           "name":  "Hardware",
+                                           "desc":  "Devices — deposit vs pallet fantasy",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSfPm01kY2ExGHJXWvmpoCbEpP3iI6wdWdDROWbwW_8ZuSe3Hg/viewform",
+                                           "group":  "network"
+                                       },
+                                       {
+                                           "id":  "pulse_color",
+                                           "name":  "Pulse color",
+                                           "desc":  "Lore / color preferences",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSeIKu6664gIIcuaLQhlKSn4XLoMm4JD0hfAeXvU1mVa5RfXzg/viewform",
+                                           "group":  "network"
+                                       },
+                                       {
+                                           "id":  "open",
+                                           "name":  "Open dump",
+                                           "desc":  "Anything else that did not fit",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSfMHegDjpJXn0Qa9g0UMqMnBKmRjcoDI0jtdoqLY7rT_GKY9Q/viewform",
+                                           "group":  "network"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "faces",
+                         "title":  "Product face surveys",
+                         "note":  "Short feedback for each public tool.",
+                         "items":  [
+                                       {
+                                           "id":  "face-bake-hex-today",
+                                           "slug":  "bake-hex-today",
+                                           "name":  "Bake HEX Today",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSfbSVgxmSAgIRWbX9u_W054yNYDthTY3o8wu2oRTGH4V-xWxA/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-bubbles",
+                                           "slug":  "bubbles",
+                                           "name":  "Bubbles",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLScULyYIOlWOMbEYmcU6iuptiOASoFa59QU-JniK640HOLTMoQ/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-chain-brief",
+                                           "slug":  "chain-brief",
+                                           "name":  "Chain Brief",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSckFUbwpQL4ZtkWdFymq39Wdz9ZV-UJ0pwWuk5KK2_ZXcfaiA/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-delta",
+                                           "slug":  "delta",
+                                           "name":  "Delta Discounts",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSdfIovL0vpyNeOM4ZCSfAcKDkpX9u7WtsRl6SXcT7TxB1r7aA/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-free-super-chat",
+                                           "slug":  "free-super-chat",
+                                           "name":  "Free Super Chat",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSc-zpxF-X8epte9uforKuxXTuUGtIlzEwUJRCi9I3TwxkE7lg/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-chart",
+                                           "slug":  "chart",
+                                           "name":  "From The Bottom",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSeIXys5bpod2RFmXUEycjoGe0fkn8hzsEJAXij2jbGPI1Carw/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-hearts",
+                                           "slug":  "hearts",
+                                           "name":  "Heart\u0027s Archive",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSc51MO8rS9iy6nvxPeMVKqAhBX-_OiEuJikrecfOnTO0OMcwA/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-hex-calculator",
+                                           "slug":  "hex-calculator",
+                                           "name":  "hex calculator",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSd8HEcl65SUCi0Sn28zmIC8SK3h5ZnLp7GLfxDLbcmxqq9vcg/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-hex-channels",
+                                           "slug":  "hex-channels",
+                                           "name":  "HEX Channels",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLScB34uerU2ZYhlid7DpmmknyfqIAZc4s0bQRg4vzebnYX1Y-g/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-hex-clout",
+                                           "slug":  "hex-clout",
+                                           "name":  "Hex Clout",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLScQ43pGLZ1D1ivUQRmKqZmetqOCBIqR1-Xz8JwlhAtW4Jbj4w/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-hex-sim",
+                                           "slug":  "hex-sim",
+                                           "name":  "HEX Stake Sim",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSctEqI1mfegoQerbIysd1c9A5Ad4SBo-8wloUYzm1Sb6GAoKg/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-guide",
+                                           "slug":  "guide",
+                                           "name":  "HEX TV Guide",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSepOJRsTa0sP2DFqt-oxQaq793F00Ga7Q_Jif0gxlq5isT8Cg/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-hex-watch",
+                                           "slug":  "hex-watch",
+                                           "name":  "HEX Watch",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLScrdEl-GE1EPZKWe2ez4Pm8HIEGG8S_m4PHvhOIYy9MqCZmVA/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-hsi-today",
+                                           "slug":  "hsi-today",
+                                           "name":  "HSI Today",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSe5ciyTq4PF_PMq67pJnd5BEfti4BNvVpKOvgqwexmdNg24Ig/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-hsi-watch",
+                                           "slug":  "hsi-watch",
+                                           "name":  "HSI Watch",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLScjn4mjaAHeVjmk9iK7B5S_Gmi8bY5iPLn88JaCfmGwBSl2xQ/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-just-the-tip",
+                                           "slug":  "just-the-tip",
+                                           "name":  "Just The Tip",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSd9KQql7ebKs1KlBOGPj55pZ7lXYX8lKLGN1aBJ0fojQGxKyQ/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-pulse-alerts",
+                                           "slug":  "pulse-alerts",
+                                           "name":  "Pulse Automation",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLScoFvcLuga3n4KrGRI63Bql33HdDt2On0GXwxuogz3QFec1Dw/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-pulse-heartbeat",
+                                           "slug":  "pulse-heartbeat",
+                                           "name":  "Pulse Heartbeat",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSd0ytVt-CyBTKBG6Ov2NiMC11XPgJ3cRtVXdwyKqqDPThfuzA/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-pulse-hex-daily",
+                                           "slug":  "pulse-hex-daily",
+                                           "name":  "Pulse HEX Daily",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSf2AK17GIPC2GXOkB3CFNgPYJuW1LEmKCLfDp7VgtUdV0HCmA/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-perch",
+                                           "slug":  "perch",
+                                           "name":  "Pulse Perch",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSebiLcU8I5kQmG0kIPsE5OYbTq4i5xzn53s6X5mx8WMFTaHFw/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-sandbox",
+                                           "slug":  "sandbox",
+                                           "name":  "Pulse Sandbox",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSdIQONt9YSJYn0NP3923yyc_hPV00Mco6I5Rtm5las8LHKvnQ/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-garden",
+                                           "slug":  "garden",
+                                           "name":  "PulseChain Garden",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLScc6EJMxoXOQdaPQd32C37EZ-OFqrTaxJIe0nXHa4ujXGHbUA/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-pulse-stats",
+                                           "slug":  "pulse-stats",
+                                           "name":  "PulseChain Statistics",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSeylkKHvLtx3cpGwuX9lrdiGIp6m8xgaA64Bgy5KUB0onv84w/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-pulsetape",
+                                           "slug":  "pulsetape",
+                                           "name":  "PulseTape",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSdUPCLzCzW1pc0iaBzzq67KPtXC9rFGdcXjujkWooNafUfm4A/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-sellhex",
+                                           "slug":  "sellhex",
+                                           "name":  "SellHEX",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLScVjqLPF1BxzGdZ1rZR3D6RstplJl7W1CB8jHRb68LABrw6NA/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-ihmb-start",
+                                           "slug":  "ihmb-start",
+                                           "name":  "Start",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLSfhtfO3Ry_RQdKYY-YAQr4jGcGCiLbgkEHx_0f1P2PaCcJkyw/viewform",
+                                           "group":  "face"
+                                       },
+                                       {
+                                           "id":  "face-tip",
+                                           "slug":  "tip",
+                                           "name":  "Tip wallet",
+                                           "desc":  "Feedback for this product face",
+                                           "href":  "https://docs.google.com/forms/d/e/1FAIpQLScJMZjO8BXWVh6kPXZRjlnpkoRJk6AMR1Zd2XC5rSsBVOEwcQ/viewform",
+                                           "group":  "face"
+                                       }
+                                   ]
+                     }
+                 ]
+}
