@@ -610,3 +610,60 @@ html[data-theme="hex"] .chat:focus-visible {
   color: #9bb0b8;
   font-variant-numeric: tabular-nums;
 }
+
+/* Tip jar — same chrome as universal footer tip cluster */
+.donate {
+  margin: 0.45rem 0 0;
+  padding: 0.35rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.55rem;
+  align-items: center;
+  font-family: ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+  font-size: 0.72rem;
+  color: #9a9a9a;
+  border-top: 1px solid color-mix(in srgb, #666 70%, transparent);
+}
+.donate .ihmb-footer-label {
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.donate .ihmb-footer-addr {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 0.7rem;
+  color: #e8e8e8;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
+.donate .ihmb-footer-copy {
+  font: inherit;
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: inherit;
+  background: transparent;
+  border: 1px solid color-mix(in srgb, #666 70%, transparent);
+  border-radius: 4px;
+  padding: 0.12rem 0.4rem;
+  cursor: pointer;
+}
+.donate .ihmb-footer-copy:hover,
+.donate .ihmb-footer-copy:focus-visible {
+  color: #e8e8e8;
+  border-color: currentColor;
+  outline: none;
+}
+.status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

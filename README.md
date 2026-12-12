@@ -2,7 +2,7 @@
 
 Public face: **https://ihelpmaybe.github.io/surveys/**
 
-Google Forms hub — start **Demand → Talent**, then ordered / optional lanes. Tip jar rides the universal footer (same as Socials). Twin list also at `/questionnaires/`.
+Google Forms hub — start **Demand → Talent**, then ordered / optional lanes. Tip jar on the page (footer donate row suppressed so the page tip is the single copy control; styled like the universal footer tip chrome). Twin list also at `/questionnaires/`.
 
 Not financial advice. Teaching decks/speeches stay in private `presentations/` (and optionally under local `site/decks` for authoring). They are **not** published on the public surveys hub.
 

@@ -142,7 +142,54 @@
     });
   }
 
+  function initDonate() {
+    const fallback = "0x64fB4919D9336a059cbD5F4428E319d0F232F64d";
+    const addrEl = document.getElementById("addr");
+    const copyBtn = document.getElementById("copy");
+    const statusEl = document.getElementById("donate-status");
+    if (!addrEl || !copyBtn) return;
+    let addr = fallback;
+    function short(a) {
+      return a.slice(0, 6) + "…" + a.slice(-4);
+    }
+    function setAddr(a) {
+      addr = a;
+      addrEl.textContent = short(a);
+      addrEl.title = a;
+      if (statusEl) statusEl.textContent = "Donate address ready";
+    }
+    setAddr(fallback);
+    const resolve =
+      typeof ihmbResolveDonate === "function"
+        ? ihmbResolveDonate()
+        : Promise.resolve({ address: fallback });
+    resolve
+      .then((tip) => {
+        if (tip && tip.address) setAddr(String(tip.address));
+      })
+      .catch(() => {
+        if (statusEl) statusEl.textContent = "Using packaged donate address";
+      });
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(addr);
+        copyBtn.textContent = "Copied";
+        if (statusEl) statusEl.textContent = "Address copied";
+        setTimeout(() => {
+          copyBtn.textContent = "Copy";
+        }, 1400);
+      } catch (_) {
+        copyBtn.textContent = "Copy failed";
+        if (statusEl) statusEl.textContent = "Copy failed — select the address manually";
+        setTimeout(() => {
+          copyBtn.textContent = "Copy";
+        }, 1800);
+      }
+    });
+  }
+
   if (qEl) qEl.addEventListener("input", () => applyFilter(qEl.value));
   initTheme();
+  initDonate();
   load();
 })();
