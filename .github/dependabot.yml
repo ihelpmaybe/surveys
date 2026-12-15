@@ -1,11 +1,3 @@
-# Actions only — this face repo has no npm package. Review every PR; no automerge.
+# No Dependabot ecosystems — static face with no root workflows to bump.
 version: 2
-updates:
-  - package-ecosystem: github-actions
-    directory: "/"
-    schedule:
-      interval: weekly
-      day: monday
-    open-pull-requests-limit: 3
-    labels:
-      - dependencies
+updates: []

@@ -2,7 +2,7 @@
 $ErrorActionPreference = 'Stop'
 $root = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
 if (-not (Test-Path (Join-Path $root 'surveys'))) {
-  $root = 'c:\Users\punki\Desktop\windows-clone'
+  throw "Cannot locate vault root above surveys (expected sibling folder)."
 }
 $surveys = Join-Path $root 'surveys'
 $forms = Get-Content (Join-Path $surveys 'builder-network\satellites\forms.json') -Raw | ConvertFrom-Json
